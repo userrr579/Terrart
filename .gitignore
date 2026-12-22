@@ -1,0 +1,21 @@
+# 原始影像、高程、工作文件、验证记录及构建产物
+/local-only/
+node_modules/
+dist/
+*.zip
+*.tif
+*.tiff
+*.grd
+*.jp2
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
