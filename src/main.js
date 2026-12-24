@@ -1,6 +1,6 @@
 import './style.css'
 import { sites, studies, picture, coordinates } from './sites.js'
-import { icon, plane, satellite, star, postmark } from './art.js'
+import { icon, plane, satellite, star } from './art.js'
 import { createPlanet } from './planet.js'
 
 const $ = selector => document.querySelector(selector)
@@ -11,8 +11,8 @@ const frameColors = [
   ['象牙白','#fffef5'], ['向日葵黄','#ffda72'], ['蜜桃粉','#ffaf9e'], ['薄荷绿','#a4debd'], ['晴空蓝','#a7d8ff']
 ]
 const seasons = [['field','春'],['sun','夏'],['leaf','秋'],['ice','冬']]
-const state = { index:0, study:0, frame:0, year:2024, folded:false, searching:false }
-const current = () => sites[state.index]
+const state = { index:-1, study:0, frame:0, year:2024, folded:false, searching:false, selected:false, hasResults:false }
+const current = () => sites[state.index < 0 ? 0 : state.index]
 const country = site => site.country.split(' · ')[0]
 const terrain = site => `<span class="terrain" style="--terrain:${site.color}">${icon(site.icon)}${site.terrain}</span>`
 
@@ -29,19 +29,17 @@ $('#app').innerHTML = `
   </header>
   <section class="map" aria-label="地球与精选点位">
     <div class="airplane">${plane}</div>
-    <div class="orbit"></div>
     <i class="spark s1">${star}</i><i class="spark s2">${star}</i><i class="spark s3">${star}</i>
     <div class="globe">
-      <canvas tabindex="0" aria-label="拖动地球或按方向键旋转"></canvas>
-      <div class="clouds" aria-hidden="true"></div>
+      <canvas tabindex="-1" aria-label="拖动地球或按方向键旋转"></canvas>
       <div class="pins"></div>
     </div>
     <div class="map-tools">
       <div class="paper">${button('zoomIn','plus','放大地球')}${button('zoomOut','minus','缩小地球')}</div>
-      ${button('spin','pause','暂停自转')}
       ${button('reset','reset','重置视角')}
     </div>
-    <article class="location paper">
+    <i class="location-leader" aria-hidden="true"></i>
+    <article class="location paper" hidden>
       <div class="location-body">
         <button id="place" title="定位当前点位"></button>
         <button id="search" aria-label="搜索卫星影像" title="搜索卫星影像（演示）">${icon('search')}</button>
@@ -54,18 +52,30 @@ $('#app').innerHTML = `
   </section>
 
   <section class="viewer" aria-label="遥感影像与艺术显色">
+    <div class="viewer-splash">
+      <h1 class="sr-only">地球色谱</h1>
+      <span class="eyebrow">SATELLITE FIELD NOTES · 2024—2026</span>
+      <img class="splash-title" alt="地球色谱" src="${assets}fonts/title.svg">
+      <p>沿着地貌，寻找地球的颜色。</p>
+      <small>旋转左侧地球，点击一个圆点开始探索</small>
+      <div class="splash-satellite">${satellite}</div>
+    </div>
+    <div class="viewer-prompt" aria-live="polite">
+      <span class="eyebrow">地点已选 · READY</span>
+      <h2 id="promptTitle"></h2>
+      <p>搜索此处的卫星影像，查看自然色主景与艺术显色样片。</p>
+      <small class="prompt-searching">正在准备影像预览…</small>
+    </div>
     <div class="print-box">
       <figure id="print" class="paper">
-        <div class="tape"></div>
         <button class="photo" type="button" aria-label="放大查看影像">
-          <img id="photo" src="${picture(sites[0])}" alt="" fetchpriority="high">
+          <img id="photo" alt="">
           <span class="enlarge">${icon('expand')}</span>
           <span id="error" hidden>加载失败，点击重试</span>
           <span class="flash">${star}${star}${star}</span>
         </button>
         <figcaption>
           <div><strong id="caption"></strong><span id="meta"></span></div>
-          <div class="stamp">${postmark}</div>
         </figcaption>
       </figure>
       <div class="print-tools">
@@ -99,14 +109,6 @@ $('#app').innerHTML = `
     </div>
   </section>
 
-  <h1 class="signature">
-    <svg class="swipe" aria-hidden="true" viewBox="0 0 310 50" preserveAspectRatio="none"><path fill="#ffd14a" d="M4 26Q83 8 299 1L289 8l18 4-17 7 14 1-22 8Q100 29 8 47l18-10-22-1 15-4Z"/></svg>
-    <img alt="地球色谱" src="${assets}fonts/title.svg">
-    <span>Earth Palette</span>
-    <i class="spark">${star}</i>
-    <svg class="rays" viewBox="0 0 54 42" aria-hidden="true"><path d="M9 27 14 5m7 25L35 9M30 37l19-8" stroke="#22303c" stroke-width="4" stroke-linecap="round"/></svg>
-  </h1>
-
   <dialog id="catalog">
     <div class="dialog-title"><h2>${icon('book')}精选地点</h2>${button('closeCatalog','close','关闭地点图鉴')}</div>
     <div class="index-list">${sites.map((site,i)=>`<button data-site="${i}">
@@ -116,7 +118,7 @@ $('#app').innerHTML = `
   </dialog>
   <dialog id="guide">
     <div class="dialog-title"><h2>${icon('help')}地球色谱</h2>${button('closeGuide','close','关闭说明')}</div>
-    <p>拖动地球，点击图钉或从「精选地点」选择一处地貌。选中后地球和云层都会停下。按播放键可恢复自转。</p>
+    <p>地球会缓慢自转。拖动地球调整视角，点击圆点或从「精选地点」选择一处地貌，地球会自动停下。点击重置视角可回到初始地球。</p>
     <p>点地名旁的放大镜，预演卫星过境预报、云影筛选和样片下载。时间尺标记主景的 UTC 日期，翻到更早的年份再搜索，可查看跨年提示。</p>
     <p>点击小图切换显色效果，点击大图查看细节。保存的是当前预览图。此版仅展示 12 处预选样片，暂未接入实时检索、在线处理和任意选点。</p>
     <h3>影像与地形资料</h3>
@@ -143,6 +145,11 @@ function notify(text) {
 }
 
 function renderDate() {
+  $('.timeline').hidden = !state.selected
+  if(!state.selected) {
+    $('#dateTag').hidden = true
+    return
+  }
   const {year} = state
   const site = current()
   const y0 = Date.UTC(year,0,1)
@@ -160,22 +167,30 @@ function renderDate() {
 
 function renderPlace() {
   const site = current()
+  $('.location').hidden = !state.selected
+  if(!state.selected) {
+    renderDate()
+    return
+  }
   $('#place').innerHTML = `<span>${icon('pin')}<strong>${site.name}</strong></span>
     <small>${country(site)}${terrain(site)}</small>`
+  $('#promptTitle').textContent = site.name
   document.querySelectorAll('[data-site]').forEach((b,i) => b.setAttribute('aria-pressed',i===state.index))
   renderDate()
 }
 
 function renderStudies() {
+  if(!state.hasResults) return
   $('#studies').innerHTML = studies.map((method,i) => `
     <button class="sample" data-study="${i}" aria-label="${method}" aria-pressed="${i===state.study}">
-      <img src="${picture(current(),i,true)}" alt=""/>
+      <img src="${picture(current(),i,true)}" alt="" loading="lazy"/>
       <span class="sample-name">${method}</span>
       <i>${icon('check')}</i>
     </button>`).join('')
 }
 
 function refreshPhoto(small=false) {
+  if(!state.selected) return
   const site = current()
   const label = studies[state.study]
   const photo = $('#photo')
@@ -192,19 +207,35 @@ function refreshPhoto(small=false) {
 }
 
 function chooseStudy(index) {
-  if(state.searching) return
+  if(state.searching || !state.hasResults) return
   state.study = (index+studies.length)%studies.length
   refreshPhoto()
 }
 function chooseSite(index) {
   stopSearch()
   state.index = index
+  state.selected = true
+  state.hasResults = false
   state.year = Number(current().date.slice(0,4))
   state.study = 0
+  $('#photo').removeAttribute('src')
+  $('#caption').textContent = ''
+  $('#meta').textContent = ''
+  $('#save').removeAttribute('href')
+  $('#studies').replaceChildren()
   planet.focus(index)
   renderPlace()
-  renderStudies()
-  refreshPhoto()
+  syncViewer()
+}
+
+function syncViewer() {
+  const viewer = $('.viewer')
+  viewer.classList.toggle('selected',state.selected)
+  viewer.classList.toggle('has-results',state.hasResults)
+  viewer.classList.toggle('searching',state.searching)
+  $('.print-box').hidden = !state.hasResults
+  $('#rail').hidden = !state.hasResults
+  $('#fold').hidden = !state.hasResults
 }
 
 function fold(folded) {
@@ -234,11 +265,17 @@ function stopSearch() {
   $('.photo').disabled=false
   $('#save').removeAttribute('aria-disabled')
   $('#fold').disabled=false
+  if(!state.hasResults) {
+    $('#photo').removeAttribute('src')
+    $('#save').removeAttribute('href')
+  }
+  syncViewer()
 }
 function runSearch() {
+  if(!state.selected) return
   if(state.searching) {
     stopSearch()
-    refreshPhoto()
+    if(state.hasResults) refreshPhoto()
     return
   }
   const id = ++sequence
@@ -270,6 +307,7 @@ function runSearch() {
   $('#save').setAttribute('aria-disabled','true')
   viewer.classList.remove('arrived')
   viewer.classList.add('working')
+  syncViewer()
   phase('01  卫星过境预报',state.year+' 年 · 演示',14)
   wait(950, () => {
     phase('02  筛选无云影像','第 1 轮 · 一年',36)
@@ -283,7 +321,7 @@ function runSearch() {
   async function downloadPreview() {
     if(Math.abs(state.year-year)>1) {
       stopSearch()
-      refreshPhoto()
+      if(state.hasResults) refreshPhoto()
       notify('两轮内没有样片，当前地点的主景在 '+year+' 年')
       return
     }
@@ -291,12 +329,16 @@ function runSearch() {
     refreshPhoto(true)
     try {
       await $('#photo').decode()
+      if(id!==sequence) return
+      state.hasResults = true
+      renderStudies()
+      $('#developing').hidden=false
+      syncViewer()
       wait(850, async () => {
         state.year=year
         renderDate()
-        planet.focus(state.index,2.15)
+        planet.focus(state.index,1.35)
         phase('高清原图加载中','预览图已就绪',78)
-        $('#developing').hidden=false
         const full = new Image()
         full.src = picture(site)
         try {
@@ -318,7 +360,7 @@ function runSearch() {
   function fail() {
     if(id!==sequence) return
     stopSearch()
-    refreshPhoto()
+    if(state.hasResults) refreshPhoto()
     notify('样片加载失败，请重新搜索')
   }
 }
@@ -342,18 +384,33 @@ $('#catalog').onclick = event => {
   chooseSite(+entry.dataset.site)
   $('#catalog').close()
 }
-$('#random').onclick = () => chooseSite((state.index+1+Math.floor(Math.random()*(sites.length-1)))%sites.length)
+$('#random').onclick = () => chooseSite(state.index < 0
+  ? Math.floor(Math.random()*sites.length)
+  : (state.index+1+Math.floor(Math.random()*(sites.length-1)))%sites.length)
 $('#help').onclick = () => $('#guide').showModal()
 $('#home').onclick = () => {
-  chooseSite(0)
+  stopSearch()
+  state.index = -1
+  state.selected = false
+  state.hasResults = false
+  state.study = 0
+  state.year = 2024
+  $('#photo').removeAttribute('src')
+  $('#studies').replaceChildren()
+  $('#caption').textContent = ''
+  $('#meta').textContent = ''
+  $('#save').removeAttribute('href')
   planet.reset()
+  renderPlace()
+  syncViewer()
   fold(false)
   setFrame(0)
 }
-$('#place').onclick = () => { if(!state.searching) planet.focus(state.index) }
+$('#place').onclick = () => { if(state.selected && !state.searching) planet.focus(state.index) }
 $('#search').onclick = runSearch
 $('#photo').onerror = () => { $('#error').hidden=false }
 $('.photo').onclick = () => {
+  if(!state.hasResults) return
   if($('#error').hidden) showLarge()
   else {
     $('#photo').removeAttribute('src')
@@ -397,7 +454,6 @@ function changeYear(year) {
 $('#prev').onclick = () => changeYear(state.year-1)
 $('#next').onclick = () => changeYear(state.year+1)
 $('#year').onclick = () => changeYear(Number(current().date.slice(0,4)))
-$('#dateTag').onclick = () => { if(!state.searching) showLarge() }
+$('#dateTag').onclick = () => { if(!state.searching && state.hasResults) showLarge() }
 renderPlace()
-renderStudies()
-refreshPhoto()
+syncViewer()

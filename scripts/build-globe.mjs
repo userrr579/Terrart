@@ -14,7 +14,7 @@ if (tiff.toString('ascii', 0, 2) !== 'II' || tags[256] !== 21601 || tags[257] !=
   tags[258] !== 16 || tags[259] !== 1 || tags[278] !== 1 || tags[339] !== 2) {
   throw new Error('Expected ETOPO1_Bed_g_geotiff.tif, 1 arc-minute grid')
 }
-const W = 3072, H = W / 2, N = W * H
+const W = 2048, H = W / 2, N = W * H
 const raster = { width: W, height: H, channels: 1 }
 const meter = new Float32Array(N)
 const spacing = 21600 / W
@@ -119,4 +119,4 @@ for (let j=0; j<580; j++) {
 }
 const waves = Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'"><g stroke="#d0ffff" opacity=".64" stroke-width="2.7" stroke-linecap="round" fill="none">'+strokes+'</g></svg>')
 await sharp(shading,{raw:{ ...raster, channels:3 }}).composite([{ input:waves }]).webp({quality:91,effort:5}).toFile('public/globe/atlas.webp')
-await sharp(medium,{raw:raster}).resize(W/2).greyscale().png().toFile('public/globe/relief.png')
+await sharp(medium,{raw:raster}).resize(W/2).greyscale().webp({quality:95,effort:5}).toFile('public/globe/relief.webp')

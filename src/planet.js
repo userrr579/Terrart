@@ -1,6 +1,5 @@
-// 地形、图钉和云层共用正交投影。北方对应 +Y 轴，中心经度为零时本初子午线正对相机。
+// 地形和图钉共用球面投影。北方对应 +Y 轴，中心经度为零时本初子午线正对相机。
 import { sites } from './sites.js'
-import { cloud, mapPin, icon } from './art.js'
 
 const rad = Math.PI / 180
 const clamp = (x, lo, hi) => Math.max(lo, Math.min(hi, x))
@@ -9,11 +8,12 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const start = { lon: -66, lat: 10, zoom: 1 }
 const base = import.meta.env.BASE_URL
 
-async function meshRenderer(canvas, map, elevation, context) {
+async function meshRenderer(canvas, map, elevation, context, three) {
+  const globe = canvas.parentElement
   const {
     WebGLRenderer, Scene, OrthographicCamera, Texture, RepeatWrapping,
     ShaderMaterial, SphereGeometry, Mesh,
-  } = await import('three')
+  } = three
   const renderer = new WebGLRenderer({ canvas, context, alpha: true, antialias: true })
   const scene = new Scene()
   const camera = new OrthographicCamera(-1, 1, 1, -1, .1, 10)
@@ -24,7 +24,7 @@ async function meshRenderer(canvas, map, elevation, context) {
   texture.needsUpdate = true
   const heights = new Texture(elevation)
   heights.needsUpdate = true
-  // 直接使用地图的 RGB 色值，叠加分段明暗、阴影网点和轮廓高光，保留漫画质感。
+  // 地图色值叠加分段明暗、阴影网点和柔和的大气边缘光。
   const material = new ShaderMaterial({
     uniforms: { atlas: { value: texture }, relief: { value: heights } },
     vertexShader: `
@@ -56,35 +56,47 @@ async function meshRenderer(canvas, map, elevation, context) {
       if(light < .23 && dots < .15 - .11*light) c *= .86;
       if(n.z < .25 && light > -.35) c = mix(c,vec3(.5,.92,1.),.47);
       if(n.z < .125) c = mix(c,vec3(.91,1.,1.),.75);
+      float rim = pow(1.0 - max(n.z, 0.0), 2.4);
+      c = mix(c, vec3(.52,.78,.87), rim * .22);
       gl_FragColor = vec4(c,1.);
     }`,
   })
-  const sphere = new Mesh(new SphereGeometry(1, 320, 200), material)
+  const sphere = new Mesh(new SphereGeometry(1, 192, 128), material)
   scene.add(sphere)
   return {
-    resize: size => renderer.setSize(size,size,false),
+    resize(size, zoom, qualityZoom=zoom) {
+      const pixels = Math.ceil(size * qualityZoom * Math.min(2,devicePixelRatio||1))
+      if(canvas.width !== pixels || canvas.height !== pixels) renderer.setSize(pixels,pixels,false)
+    },
+    display(size,zoom) {
+      globe.style.width = size * zoom+'px'
+      globe.style.height = size * zoom+'px'
+      globe.style.left = size*(1-zoom)/2+'px'
+      globe.style.top = size*(1-zoom)/2+'px'
+    },
     draw({lat,lon,zoom}) {
       sphere.rotation.set(rad * lat, -rad * (lon + 90), 0, 'XYZ')
-      sphere.scale.setScalar(zoom)
       renderer.render(scene,camera)
     },
   }
 }
 
-// 无 WebGL 时用 Canvas 投影同一张地图。自转期间复用各像素的经纬度和光照，只更新经度偏移。
+// 无 WebGL 时用 Canvas 投影同一张地图。动画期间复用各像素的经纬度与光照，只更新经度偏移。
 function softwareRenderer(canvas, map) {
+  const globe = canvas.parentElement
   const ctx = canvas.getContext('2d')
   const pixels = document.createElement('canvas')
   const w = pixels.width = map.width, h = pixels.height = map.height
   const sample = pixels.getContext('2d')
   sample.drawImage(map,0,0)
   const src = sample.getImageData(0,0,w,h).data
-  let size, frame, offsets, light, cachedLat, cachedZoom
-  function project(lat, zoom) {
+  let size, frame, offsets, light, mask, cachedLat
+  function project(lat) {
     const s = Math.sin(lat*rad), c = Math.cos(lat*rad)
     for(let i=0; i<size*size; i++) {
-      const x = (2*(i%size)/size - 1)/zoom
-      const y = (1 - 2*Math.floor(i/size)/size)/zoom
+      const x = 2*(i%size)/size - 1
+      const y = 1 - 2*Math.floor(i/size)/size
+      mask[i] = x*x+y*y <= 1 ? 1 : 0
       const z = Math.sqrt(Math.max(0,1-x*x-y*y))
       const u = w*(1.5 + Math.atan2(x,z*c-y*s)/(2*Math.PI))
       const v = clamp(Math.floor(h*(.5-Math.asin(y*c+z*s)/Math.PI)),0,h-1)
@@ -93,18 +105,27 @@ function softwareRenderer(canvas, map) {
       light[i] = l < -.35 ? .53 : l < -.17 ? .7 : l < .16 ? .86 : l>.77 ? 1.09 : 1
     }
     cachedLat = lat
-    cachedZoom = zoom
   }
   return {
-    resize(n) {
+    resize(baseSize, zoom, qualityZoom=zoom) {
       cachedLat = null
-      size = canvas.width = canvas.height = Math.min(n,760)
+      const dpr = Math.min(2,devicePixelRatio||1)
+      size = Math.min(Math.ceil(baseSize * qualityZoom * dpr),1400)
+      if(canvas.width === size && canvas.height === size) return
+      canvas.width = canvas.height = size
       frame = ctx.createImageData(size,size)
       light = new Float32Array(size*size)
+      mask = new Uint8Array(size*size)
       offsets = new Uint32Array(size*size)
     },
+    display(baseSize,zoom) {
+      globe.style.width = baseSize * zoom+'px'
+      globe.style.height = baseSize * zoom+'px'
+      globe.style.left = baseSize*(1-zoom)/2+'px'
+      globe.style.top = baseSize*(1-zoom)/2+'px'
+    },
     draw({lat,lon,zoom}) {
-      if (cachedLat !== lat || cachedZoom !== zoom) project(lat,zoom)
+      if (cachedLat !== lat) project(lat)
       const shift = Math.round(w*lon/360)
       const dest = frame.data
       for(let i=0;i<offsets.length;i++) {
@@ -115,7 +136,7 @@ function softwareRenderer(canvas, map) {
         dest[i*4] = src[start]*k
         dest[i*4+1] = src[start+1]*k
         dest[i*4+2] = src[start+2]*k + (1-k)*65
-        dest[i*4+3] = 255
+        dest[i*4+3] = mask[i]*255
       }
       ctx.putImageData(frame,0,0)
     },
@@ -135,85 +156,95 @@ function projected(lat, lon, view, radius) {
 
 export function createPlanet(root, onPick) {
   const canvas = root.querySelector('canvas')
-  const spin = root.querySelector('#spin')
+  const globe = root.querySelector('.globe')
+  const leader = root.querySelector('.location-leader')
+  const location = root.querySelector('.location')
+  root.dataset.ready = 'false'
   const pins = sites.map((site, index) => {
     const pin = document.createElement('button')
     pin.className = 'geo-pin'
-    pin.innerHTML = mapPin + '<span>'+site.name+'</span>'
+    pin.innerHTML = '<i class="pin-surface" aria-hidden="true"></i><span>'+site.name+'</span>'
     pin.setAttribute('aria-label','选择'+site.name)
     pin.addEventListener('click', () => onPick(index))
     root.querySelector('.pins').append(pin)
     return pin
   })
-  // 云层略高于地表。拖动时跟随视角，自动播放时沿反方向漂移。
-  const clouds = [
-    [24,-144,26,0,-8], [7,-118,13,2,3], [-24,-126,20,1,-10],
-    [-43,-90,19,2,6], [-5,-20,16,2,-6], [5,17,25,0,8],
-    [56,-88,18,1,3], [29,-38,19,0,2], [-12,70,24,1,-3],
-    [49,77,24,0,6], [5,118,16,2,-8], [24,172,22,1,-6],
-    [-29,144,27,0,6], [60,-174,17,2,10], [-50,27,22,2,0]
-  ].map(([lat,lon,width,type,angle]) => {
-    const node = document.createElement('div')
-    node.className = 'cloud'
-    node.innerHTML = cloud(type)
-    node.style.width = width+'%'
-    node.style.rotate = angle+'deg'
-    root.querySelector('.clouds').append(node)
-    return {lat,lon,node}
-  })
-  let active = 0, running = !reduced.matches, drift = 0, renderer, drag, tween
+  let active = -1, running = !reduced.matches, renderer, drag, tween, hoverPaused = false
   let size = 1, last = 0, dirty = true, raf
+  let drawnZoom = 0
   const view = {...start}
+  for(const pin of pins) {
+    pin.addEventListener('pointerenter',() => {
+      if(active < 0 && running) {
+        running = false
+        hoverPaused = true
+      }
+    })
+    pin.addEventListener('pointerleave',() => {
+      if(!hoverPaused) return
+      hoverPaused = false
+      if(active < 0) {
+        running = true
+        dirty = true
+        schedule()
+      }
+    })
+  }
 
-  function showSpin() {
-    spin.innerHTML = icon(running ? 'pause' : 'play')
-    const action = running ? '暂停自转' : '恢复自转'
-    spin.setAttribute('aria-label',action)
-    spin.title = action
-  }
-  function pause() {
-    running = false
-    showSpin()
-  }
   function updateLayers() {
     const radius = size * .5 * view.zoom
-    const placed = []
-    // 先放置选中点，再错开投影后相互重叠的图钉，用引线指向原坐标。
-    const order = [active,...pins.keys()].filter((i,k)=>k===0 || i!==active)
-    for(const i of order) {
+    for(let i=0;i<pins.length;i++) {
       const pin = pins[i]
       const point = projected(sites[i].lat,sites[i].lon,view,radius)
       const selected = active === i
       const {x,y,z} = point
-      pin.hidden = z < .14 || Math.hypot(x,y) > size*.504
+      pin.hidden = z < .08
       if(pin.hidden) continue
-      let dx = 0, dy = 0
-      const gap = Math.max(26, Math.min(43, size*.062))
-      for (let attempt=0;attempt<12;attempt++) {
-        if(!placed.some(p => Math.hypot(x+dx-p.x,(y+dy-p.y)*.77) < gap)) break
-        const phi = (attempt*137 - 115) * rad
-        dx = Math.cos(phi)*gap*(1+attempt*.05)
-        dy = Math.sin(phi)*gap*(1+attempt*.05)
-      }
-      placed.push({x:x+dx,y:y+dy})
       pin.classList.toggle('active',selected)
-      pin.style.transform = 'translate('+ (x+dx).toFixed(2)+'px,'+ (y+dy).toFixed(2)+'px) translate(-50%,-86%)'
-      pin.style.setProperty('--length',Math.hypot(dx,dy)+'px')
-      pin.style.setProperty('--direction',Math.atan2(-dy,-dx)+'rad')
+      pin.style.left = (50+100*x/(size*view.zoom))+'%'
+      pin.style.top = (50+100*y/(size*view.zoom))+'%'
     }
-    for(const item of clouds) {
-      const p = projected(item.lat, item.lon+drift,view,radius*1.038)
-      const opacity = clamp((p.z+.2)*4,0,1)*clamp(2.25-view.zoom,0,1)
-      item.node.hidden = opacity===0
-      if(item.node.hidden) continue
-      item.node.style.opacity = opacity
-      item.node.style.transform = 'translate(-50%,-50%) scale('+ (.89+Math.max(0,p.z)*.16)+')'
-      item.node.style.left = (50+100*p.x/size)+'%'
-      item.node.style.top = (50+100*p.y/size)+'%'
+    const selectedSite = active < 0 ? null : sites[active]
+    if(!selectedSite || location.hidden) {
+      leader.hidden = true
+      return
     }
+    const anchor = projected(selectedSite.lat,selectedSite.lon,view,radius)
+    const cardWidth = Math.min(location.offsetWidth,size*.56)
+    const cardHeight = location.offsetHeight
+    const gap = Math.max(16,Math.min(28,size*.035))
+    const anchorX = size*.5+anchor.x
+    const anchorY = size*.5+anchor.y
+    const rightSpace = size-anchorX-8
+    const leftSpace = anchorX-8
+    let left, top, edgeX, edgeY
+    if(Math.max(rightSpace,leftSpace) >= cardWidth+gap) {
+      const rightSide = rightSpace >= cardWidth+gap || rightSpace >= leftSpace
+      left = clamp(anchorX+(rightSide?gap:-gap-cardWidth),8,size-cardWidth-8)
+      top = clamp(anchorY-cardHeight*.5,8,size-cardHeight-8)
+      edgeX = rightSide ? left : left+cardWidth
+      edgeY = clamp(anchorY,top+12,top+cardHeight-12)
+    } else {
+      left = clamp(anchorX-cardWidth*.5,8,size-cardWidth-8)
+      const below = anchorY+gap+cardHeight <= size-8
+      top = below ? anchorY+gap : clamp(anchorY-gap-cardHeight,8,size-cardHeight-8)
+      edgeX = clamp(anchorX,left+12,left+cardWidth-12)
+      edgeY = below ? top : top+cardHeight
+    }
+    location.style.width = cardWidth+'px'
+    location.style.left = left+'px'
+    location.style.top = top+'px'
+    const dx = edgeX-anchorX
+    const dy = edgeY-anchorY
+    leader.hidden = false
+    leader.style.left = anchorX+'px'
+    leader.style.top = anchorY+'px'
+    leader.style.width = Math.hypot(dx,dy)+'px'
+    leader.style.rotate = Math.atan2(dy,dx)+'rad'
   }
   function frame(time) {
     const dt = Math.min(100,time-last)/1000
+    if(!renderer) return
     if(!dirty && !tween && !running) return
     if(dt < .032 && !dirty) return schedule()
     last = time
@@ -223,9 +254,13 @@ export function createPlanet(root, onPick) {
       for (const key of ['lat','lon','zoom']) view[key] = tween.from[key]+(tween.to[key]-tween.from[key])*k
       if(t===1) { tween = null; view.lon = wrap(view.lon) }
     } else if(running) {
-      // 地表每秒向东转 0.65°，云层相对地表向西漂移 1.01°，画面中净向西 0.36°。
       view.lon = wrap(view.lon - dt * .65)
-      drift = wrap(drift - dt * 1.01)
+    }
+    renderer.display(size,view.zoom)
+    const qualityZoom = tween ? Math.min(2.2,Math.ceil(view.zoom*2)/2) : view.zoom
+    if(drawnZoom !== qualityZoom) {
+      drawnZoom = qualityZoom
+      renderer.resize(size,view.zoom,qualityZoom)
     }
     renderer?.draw(view)
     updateLayers()
@@ -246,26 +281,18 @@ export function createPlanet(root, onPick) {
   }
   function focus(i, zoom=1.12) {
     active = i
-    if(running) pause()
+    running = false
     moveTo({lon:sites[i].lon, lat:sites[i].lat, zoom}, zoom>1.5?900:720)
   }
-  function resume() {
-    running = true
-    showSpin()
-    moveTo({zoom:1,lat:clamp(view.lat,-35,35)})
-  }
   function changeZoom(factor) {
-    pause()
-    moveTo({zoom:clamp((tween?.to.zoom ?? view.zoom)*factor,1,3.5)},320)
+    moveTo({zoom:clamp((tween?.to.zoom ?? view.zoom)*factor,1,2.2)},320)
   }
   function reset() {
     tween = null
+    active = -1
     running = !reduced.matches
-    drift = 0
-    showSpin()
     moveTo(start)
   }
-  spin.onclick = () => running ? pause() : resume()
   root.querySelector('#zoomIn').onclick = () => changeZoom(1.32)
   root.querySelector('#zoomOut').onclick = () => changeZoom(1/1.32)
   root.querySelector('#reset').onclick = reset
@@ -279,41 +306,61 @@ export function createPlanet(root, onPick) {
     const dx = e.clientX-drag.x, dy = e.clientY-drag.y
     if(Math.abs(dx)+Math.abs(dy)<3) return
     drag.moved = true
-    if(running) pause()
+    if(running) {
+      drag.wasRunning = true
+      running = false
+    }
     tween = null
     view.lon = wrap(drag.lon - dx * 155/size/view.zoom)
     view.lat = clamp(drag.lat + dy * 155/size/view.zoom,-85,85)
     dirty = true
     schedule()
   }
-  canvas.onlostpointercapture = () => { drag = null }
+  canvas.onlostpointercapture = () => {
+    if(drag?.moved && drag.wasRunning && active < 0) {
+      running = true
+      schedule()
+    }
+    drag = null
+  }
   canvas.onkeydown = e => {
     const shift = {ArrowLeft:[12,0],ArrowRight:[-12,0],ArrowUp:[0,-10],ArrowDown:[0,10]}[e.key]
     if(!shift) return
     e.preventDefault()
-    pause()
     moveTo({lon:view.lon+shift[0],lat:clamp(view.lat+shift[1],-80,80)},240)
   }
 
   function resize() {
-    size = canvas.clientWidth
-    renderer?.resize(Math.ceil(size * Math.min(2,devicePixelRatio||1)))
+    size = root.clientWidth
+    drawnZoom = 0
+    if(renderer) {
+      renderer.display(size,view.zoom)
+      renderer.resize(size,view.zoom)
+    }
     dirty = true
     schedule()
   }
-  showSpin()
-  new ResizeObserver(resize).observe(canvas)
+  new ResizeObserver(resize).observe(root)
   const load = async path => {
     const img = new Image()
+    img.decoding = 'async'
+    img.fetchPriority = 'high'
     img.src = base+'globe/'+path
     await img.decode()
     return img
   }
-  Promise.all([load('atlas.webp'), load('relief.png')]).then(async ([atlas, relief]) => {
-    const gl = canvas.getContext('webgl2', {alpha:true,antialias:true})
-    renderer = gl ? await meshRenderer(canvas,atlas,relief,gl) : softwareRenderer(canvas,atlas)
+  const gl = canvas.getContext('webgl2', {alpha:true,antialias:true})
+  Promise.all([
+    load('atlas.webp'),
+    load('relief.webp'),
+    gl ? import('three') : Promise.resolve(null),
+  ]).then(async ([atlas, relief, three]) => {
+    renderer = gl ? await meshRenderer(canvas,atlas,relief,gl,three) : softwareRenderer(canvas,atlas)
     root.dataset.renderer = gl?'webgl':'canvas'
+    root.dataset.ready = 'true'
+    canvas.tabIndex = 0
+    canvas.style.pointerEvents = 'auto'
     resize()
-  }).catch(() => { root.classList.add('unavailable') })
+  }).catch(() => { root.classList.add('unavailable'); root.dataset.ready = 'error' })
   return { focus, reset }
 }
