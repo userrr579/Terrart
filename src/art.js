@@ -49,12 +49,12 @@ export const plane = `<svg aria-hidden="true" viewBox="0 0 185 160" fill="none" 
 <path d="M59 58 45 62m18 4-6 4" stroke-width="2.5"/>
 </svg>`
 
-export const satellite = `<svg role="presentation" viewBox="0 0 222 144" stroke="#202d3b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+export const satellite = id => `<svg role="presentation" viewBox="0 0 222 144" stroke="#202d3b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M2 133C51 128 70 85 65 63 55 13 9 40 34 59S144 76 219 7" stroke-width="1.8" stroke-dasharray="4 7"/>
 <g class="sat-body" transform="rotate(-18 113 72)">
  <g fill="#fcb643"><path d="M57 65h107v9H57z"/><path d="M109 46V24h5v24"/><circle cx="111.5" cy="22" r="5" fill="#f57647"/></g>
- <g id="solar"><path d="m26 53 4-4h47v39H30l-4-5Z" fill="#2058a0"/><path d="M26 49h51v34H26z" fill="#468be1"/><path d="m30 81 26-30h12L41 81Zm20 0 24-29v8L58 81Z" fill="#7bc1f8" stroke="none"/><path d="M43 50v32m17-32v32M27 66h50" stroke-width="2"/></g>
- <use href="#solar" x="118"/>
+ <g id="solar-${id}"><path d="m26 53 4-4h47v39H30l-4-5Z" fill="#2058a0"/><path d="M26 49h51v34H26z" fill="#468be1"/><path d="m30 81 26-30h12L41 81Zm20 0 24-29v8L58 81Z" fill="#7bc1f8" stroke="none"/><path d="M43 50v32m17-32v32M27 66h50" stroke-width="2"/></g>
+ <use href="#solar-${id}" x="118"/>
  <path d="M89 48 99 38h39v54l-9 9H89Z" fill="#f1a12c"/>
  <path d="M89 48 99 38h39l-9 10Z" fill="#fff6da"/>
  <path d="M89 48h40v53H89z" fill="#ffda55"/>
