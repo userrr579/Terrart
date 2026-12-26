@@ -122,7 +122,9 @@ export function createPlanet(root, onPick) {
     let anchor
     for(let i=0;i<pins.length;i++) {
       const pin = pins[i]
-      const {x,y,z} = projected(sites[i].lat,sites[i].lon,view)
+      // Pins use a tiny deterministic display offset when nearby locations
+      // would overlap. Focus and metadata still use the source coordinates.
+      const {x,y,z} = projected(sites[i].pinLat ?? sites[i].lat,sites[i].pinLon ?? sites[i].lon,view)
       pin.classList.toggle('active',active===i)
       pin.hidden = z < .05
       if(pin.hidden) continue

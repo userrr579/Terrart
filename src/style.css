@@ -316,6 +316,7 @@ dialog p{font-size:15px;line-height:1.8}
 .index-list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
 .index-list button{border:2px solid;text-align:left;justify-content:start;padding:8px;gap:12px;background:var(--white)}
 .index-list img{width:32%;aspect-ratio:1;object-fit:cover;border:1px solid}
+.catalog-pending{display:grid;place-items:center;width:32%;aspect-ratio:1;border:1px dashed #70838a;background:#e7efed;color:#52616b;text-align:center;font-size:11px;font-weight:800;line-height:1.45}
 .index-list strong{font-size:16px;font-weight:800;display:block}
 .index-list small{display:block;margin:.48em 0;font-size:12px}
 .index-list .terrain{font-size:12px}

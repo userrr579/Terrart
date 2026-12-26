@@ -1,0 +1,66 @@
+{
+  "id": "39",
+  "name": "多瑙河三角洲",
+  "roman": "Danube Delta",
+  "country": "罗马尼亚 · Romania",
+  "terrain": "分汊水网 · 芦苇湿地",
+  "lat": 45.16,
+  "lon": 29.52,
+  "preferred_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "process": "wet",
+  "recommended_assets": [
+    "B08",
+    "B04",
+    "B03"
+  ],
+  "span_km": 20,
+  "caption": "分汊河流、湖泊和芦苇岛拼成细密水网。",
+  "item_id": "S2A_MSIL2A_20240824T085551_R007_T35TPL_20240824T151452",
+  "date_utc": "2024-08-24T08:55:51.024000Z",
+  "cloud_cover_pct": 0.000491,
+  "mgrs_tile": "35TPL",
+  "item_bbox": [
+    28.2700757,
+    45.0341901,
+    29.7105441,
+    46.0462655
+  ],
+  "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20240824T085551_R007_T35TPL_20240824T151452",
+  "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+  "image_files": [
+    "original.webp",
+    "percent-gamma.webp",
+    "recommended.webp"
+  ],
+  "processing": {
+    "original": "Sentinel-2 L2A B04/B03/B02 true-colour RGB, MPC Data API scene rescale",
+    "percent_gamma": "Per-channel 2nd–98th percentile stretch followed by gamma correction (gamma=0.90)",
+    "recommended": "Sentinel-2 L2A B08/B04/B03, MPC Data API scene rescale, mild saturation/sharpen"
+  },
+  "source_urls": {
+    "original": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2A_MSIL2A_20240824T085551_R007_T35TPL_20240824T151452&width=2048&height=2048&rescale=0%2C4000&nodata=0&format=png&assets=B04&assets=B03&assets=B02",
+    "recommended": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2A_MSIL2A_20240824T085551_R007_T35TPL_20240824T151452&width=2048&height=2048&rescale=0%2C4000&nodata=0&format=png&assets=B08&assets=B04&assets=B03"
+  },
+  "source_projection": {
+    "epsg": 32635,
+    "transform": [
+      10,
+      0,
+      600000,
+      0,
+      -10,
+      5100000
+    ],
+    "shape": [
+      10980,
+      10980
+    ]
+  },
+  "generated_utc": "2026-12-26T08:05:38.905Z"
+}

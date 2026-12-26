@@ -1,0 +1,67 @@
+{
+  "id": "57",
+  "name": "开罗—吉萨城市边缘",
+  "roman": "Cairo–Giza Urban Edge",
+  "country": "埃及 · Egypt",
+  "terrain": "城市 · 尼罗河绿带 · 沙漠",
+  "lat": 29.98,
+  "lon": 31.13,
+  "preferred_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "process": "urban",
+  "recommended_assets": [
+    "B12",
+    "B11",
+    "B04"
+  ],
+  "span_km": 18,
+  "caption": "密集城市纹理在尼罗河绿带和沙漠之间突然收束。",
+  "item_id": "S2B_MSIL2A_20240113T083219_R021_T36RUU_20240113T121520",
+  "date_utc": "2024-01-13T08:32:19.024000Z",
+  "cloud_cover_pct": 0.000823,
+  "mgrs_tile": "36RUU",
+  "item_bbox": [
+    30.91139663,
+    29.72604903,
+    32.06723105,
+    30.72965025
+  ],
+  "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240113T083219_R021_T36RUU_20240113T121520",
+  "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+  "image_files": [
+    "original.webp",
+    "percent-gamma.webp",
+    "recommended.webp"
+  ],
+  "processing": {
+    "original": "Sentinel-2 L2A B04/B03/B02 true-colour RGB, MPC Data API scene rescale",
+    "percent_gamma": "Per-channel 2nd–98th percentile stretch followed by gamma correction (gamma=0.90)",
+    "recommended": "Sentinel-2 L2A B12/B11/B04, MPC Data API scene rescale, mild saturation/sharpen"
+  },
+  "source_urls": {
+    "original": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2B_MSIL2A_20240113T083219_R021_T36RUU_20240113T121520&width=2048&height=2048&rescale=0%2C4000&nodata=0&format=png&assets=B04&assets=B03&assets=B02",
+    "recommended": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2B_MSIL2A_20240113T083219_R021_T36RUU_20240113T121520&width=2048&height=2048&rescale=0%2C4000&nodata=0&format=png&assets=B12&assets=B11&assets=B04"
+  },
+  "source_projection": {
+    "epsg": 32636,
+    "transform": [
+      10,
+      0,
+      300000,
+      0,
+      -10,
+      3400020
+    ],
+    "shape": [
+      10980,
+      10980
+    ]
+  },
+  "generated_utc": "2026-12-26T08:19:23.388Z"
+}

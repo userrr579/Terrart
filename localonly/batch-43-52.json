@@ -1,0 +1,25 @@
+{
+  "requested_start": 43,
+  "requested_end": 52,
+  "requested_count": 10,
+  "processed_count": 10,
+  "processed_ids": [
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52"
+  ],
+  "grids": [
+    "grids/group-41-42-43.webp",
+    "grids/group-44-45-46.webp",
+    "grids/group-47-48-49.webp",
+    "grids/group-50-51-52.webp"
+  ],
+  "generated_utc": "2026-12-26T12:40:29.942Z"
+}

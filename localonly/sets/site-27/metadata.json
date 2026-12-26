@@ -1,0 +1,97 @@
+{
+  "id": "27",
+  "name": "乌尤尼盐沼",
+  "roman": "Salar de Uyuni",
+  "country": "玻利维亚 · Bolivia",
+  "terrain": "盐壳多边形 · 高原",
+  "lat": -20.13,
+  "lon": -67.49,
+  "preferred_months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "process": "dry",
+  "recommended_assets": [
+    "B12",
+    "B08",
+    "B04"
+  ],
+  "span_km": 12,
+  "caption": "干季盐壳纹理与浅色盐盘铺开，细小的地表脉络从湖心向外分叉。",
+  "item_id": "S2C_MSIL2A_20260919T143741_R096_T19KFT_20260919T174907",
+  "date_utc": "2026-09-19T14:37:41.025000Z",
+  "cloud_cover_pct": 0.256904,
+  "mgrs_tile": "19KFT",
+  "item_bbox": [
+    -68.044701,
+    -20.8853661,
+    -66.9832822,
+    -19.8846051
+  ],
+  "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260919T143741_R096_T19KFT_20260919T174907",
+  "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/tiles/WebMercatorQuad",
+  "rescale_max": 11000,
+  "image_files": [
+    "original.webp",
+    "percent-gamma.webp",
+    "recommended.webp"
+  ],
+  "processing": {
+    "original": "Sentinel-2 L2A B04/B03/B02 true-colour RGB, MPC Data API scene rescale",
+    "percent_gamma": "Per-channel 2nd–98th percentile stretch followed by gamma correction (gamma=0.90)",
+    "recommended": "Sentinel-2 L2A B12/B08/B04, MPC Data API scene rescale, mild saturation/sharpen"
+  },
+  "source_urls": {
+    "tilejson": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=sentinel-2-l2a&item=S2C_MSIL2A_20260919T143741_R096_T19KFT_20260919T174907",
+    "original_assets": [
+      "B04",
+      "B03",
+      "B02"
+    ],
+    "recommended_assets": [
+      "B12",
+      "B08",
+      "B04"
+    ]
+  },
+  "source_projection": {
+    "epsg": 32719,
+    "transform": [
+      10,
+      0,
+      600000,
+      0,
+      -10,
+      7800040
+    ],
+    "shape": [
+      10980,
+      10980
+    ]
+  },
+  "rendering": {
+    "method": "Microsoft Planetary Computer WebMercatorQuad tiles mosaicked and cropped by geographic center",
+    "zoom": 14,
+    "original_tiles_requested": 49,
+    "original_tiles_received": 49,
+    "recommended_tiles_requested": 49,
+    "recommended_tiles_received": 49,
+    "rescale_max": 11000
+  },
+  "generated_utc": "2026-12-26T12:24:22.773Z",
+  "quality_check": {
+    "asset": "SCL",
+    "sample_point": [
+      -67.49,
+      -20.13
+    ],
+    "scl_class": 5,
+    "class_name": "非植被地表",
+    "note": "中心点不是云/云影；浅色为高反射盐壳。整景云量0.26%。",
+    "scope": "single center point; eo:cloud_cover is scene-level"
+  }
+}

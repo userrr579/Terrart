@@ -1,0 +1,64 @@
+{
+  "id": "61",
+  "name": "刚果盆地桑加森林",
+  "roman": "Sangha Forest",
+  "country": "刚果共和国 · Republic of the Congo",
+  "terrain": "赤道密林 · 河流林",
+  "lat": 2,
+  "lon": 16,
+  "preferred_months": [
+    12,
+    1,
+    2
+  ],
+  "process": "forest",
+  "recommended_assets": [
+    "B08",
+    "B04",
+    "B03"
+  ],
+  "span_km": 24,
+  "caption": "连续深绿森林被银色河道和湿地轻轻切开。",
+  "item_id": "S2A_MSIL2A_20240120T091301_R050_T33NXC_20240120T141246",
+  "date_utc": "2024-01-20T09:13:01.024000Z",
+  "cloud_cover_pct": 0,
+  "mgrs_tile": "33NXC",
+  "item_bbox": [
+    15.89904032,
+    1.72005747,
+    16.83146682,
+    2.71383741
+  ],
+  "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20240120T091301_R050_T33NXC_20240120T141246",
+  "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+  "image_files": [
+    "original.webp",
+    "percent-gamma.webp",
+    "recommended.webp"
+  ],
+  "processing": {
+    "original": "Sentinel-2 L2A B04/B03/B02 true-colour RGB, MPC Data API scene rescale",
+    "percent_gamma": "Per-channel 2nd–98th percentile stretch followed by gamma correction (gamma=0.90)",
+    "recommended": "Sentinel-2 L2A B08/B04/B03, MPC Data API scene rescale, mild saturation/sharpen"
+  },
+  "source_urls": {
+    "original": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2A_MSIL2A_20240120T091301_R050_T33NXC_20240120T141246&width=2048&height=2048&rescale=0%2C4000&nodata=0&format=png&assets=B04&assets=B03&assets=B02",
+    "recommended": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2A_MSIL2A_20240120T091301_R050_T33NXC_20240120T141246&width=2048&height=2048&rescale=0%2C4000&nodata=0&format=png&assets=B08&assets=B04&assets=B03"
+  },
+  "source_projection": {
+    "epsg": 32633,
+    "transform": [
+      10,
+      0,
+      600000,
+      0,
+      -10,
+      300000
+    ],
+    "shape": [
+      10980,
+      10980
+    ]
+  },
+  "generated_utc": "2026-12-26T08:23:34.179Z"
+}

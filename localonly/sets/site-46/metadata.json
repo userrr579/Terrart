@@ -1,0 +1,65 @@
+{
+  "id": "46",
+  "name": "达洛尔—达纳基勒洼地",
+  "roman": "Dallol–Danakil Depression",
+  "country": "埃塞俄比亚 · Ethiopia",
+  "terrain": "盐丘 · 热液色斑",
+  "lat": 14.24,
+  "lon": 40.3,
+  "preferred_months": [
+    11,
+    12,
+    1,
+    2
+  ],
+  "process": "volcano",
+  "recommended_assets": [
+    "B12",
+    "B11",
+    "B04"
+  ],
+  "span_km": 18,
+  "caption": "盐丘与热液沉积在沙漠里留下柠檬黄和铜绿斑块。",
+  "item_id": "S2C_MSIL2A_20251203T074311_R092_T37PFR_20251203T113611",
+  "date_utc": "2025-12-03T07:43:11.025000Z",
+  "cloud_cover_pct": 0.002804,
+  "mgrs_tile": "37PFR",
+  "item_bbox": [
+    39.9239229,
+    13.4725398,
+    40.9464047,
+    14.4710005
+  ],
+  "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20251203T074311_R092_T37PFR_20251203T113611",
+  "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+  "image_files": [
+    "original.webp",
+    "percent-gamma.webp",
+    "recommended.webp"
+  ],
+  "processing": {
+    "original": "Sentinel-2 L2A B04/B03/B02 true-colour RGB, MPC Data API scene rescale",
+    "percent_gamma": "Per-channel 2nd–98th percentile stretch followed by gamma correction (gamma=0.90)",
+    "recommended": "Sentinel-2 L2A B12/B11/B04, MPC Data API scene rescale, mild saturation/sharpen"
+  },
+  "source_urls": {
+    "original": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2C_MSIL2A_20251203T074311_R092_T37PFR_20251203T113611&width=2048&height=2048&rescale=0%2C4000&nodata=0&format=png&assets=B04&assets=B03&assets=B02",
+    "recommended": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2C_MSIL2A_20251203T074311_R092_T37PFR_20251203T113611&width=2048&height=2048&rescale=0%2C4000&nodata=0&format=png&assets=B12&assets=B11&assets=B04"
+  },
+  "source_projection": {
+    "epsg": 32637,
+    "transform": [
+      10,
+      0,
+      600000,
+      0,
+      -10,
+      1600020
+    ],
+    "shape": [
+      10980,
+      10980
+    ]
+  },
+  "generated_utc": "2026-12-26T08:12:54.259Z"
+}

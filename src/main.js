@@ -13,6 +13,9 @@ const state = { index:-1, study:0, year:2024, phase:'idle', folded:false }
 const current = () => sites[state.index < 0 ? 0 : state.index]
 const country = site => site.country.split(' · ')[0]
 const terrain = site => `<span class="terrain" style="--terrain:${site.color}">${icon(site.icon)}${site.terrain}</span>`
+const catalogImage = site => site.available === false
+  ? '<span class="catalog-pending">点位已加入<br>影像待补</span>'
+  : `<img src="${picture(site,0,true)}" loading="lazy" alt="">`
 
 $('#app').innerHTML = `
   <header>
@@ -109,7 +112,7 @@ $('#app').innerHTML = `
   <dialog id="catalog">
     <div class="dialog-title"><h2>${icon('book')}精选地点</h2>${button('closeCatalog','close','关闭地点图鉴')}</div>
     <div class="index-list">${sites.map((site,i)=>`<button data-site="${i}">
-      <img src="${picture(site,0,true)}" loading="lazy" alt="">
+      ${catalogImage(site)}
       <span><strong>${site.name}</strong><small>${country(site)} · ${site.date}</small>${terrain(site)}</span>
     </button>`).join('')}</div>
   </dialog>
@@ -117,7 +120,7 @@ $('#app').innerHTML = `
     <div class="dialog-title"><h2>${icon('help')}地球色谱</h2>${button('closeGuide','close','关闭说明')}</div>
     <p>地球会缓慢自转。拖动或按方向键旋转，使用鼠标滚轮或加减键缩放。点击圆点或从「精选地点」选择地貌后，地球会自动停下。点击左上角 Terrart 返回首页。</p>
     <p>点地名旁的放大镜，预演卫星过境预报、云影筛选和样片下载。查询完成后，时间尺会标记主景的 UTC 日期。切换到相邻年份再搜索，可查看跨年提示。</p>
-    <p>点击小图切换显色效果，点击大图查看细节。保存的是当前预览图。此版仅展示 12 处预选样片，暂未接入实时检索、在线处理和任意选点。</p>
+     <p>点击小图切换显色效果，点击大图查看细节。保存的是当前预览图。网页已先接入全部地球点位；新增点位的影像素材将在后续批次补充。</p>
     <h3>影像与地形资料</h3>
     <p lang="en">Contains modified Copernicus Sentinel data (2024–2026). Source: <a href="https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a" target="_blank" rel="noreferrer">Microsoft Planetary Computer, Sentinel-2 L2A</a>.</p>
     <p>地球浮雕基于 <a href="https://www.ncei.noaa.gov/products/etopo-global-relief-model" target="_blank" rel="noreferrer">NOAA ETOPO1</a>，海岸和水系取自 <a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">Natural Earth</a>。地形起伏和颜色经过艺术化夸张。</p>
@@ -164,10 +167,13 @@ function renderPlace() {
   document.querySelectorAll('[data-site]').forEach((b,i) => b.setAttribute('aria-pressed',i===state.index))
   if(state.index < 0) return
   const site = current()
+  const pending = site.available === false
   $('#promptEyebrow').textContent = country(site)+' · '+site.roman.toUpperCase()
   $('#place').innerHTML = `<span>${icon('pin')}<strong>${site.name}</strong></span>
     <small>${country(site)}${terrain(site)}</small>`
   $('#promptTitle').textContent = site.name
+  $('.prompt-description').textContent = pending ? '点位已加入地球，影像素材将在后续批次补充。' : '点击地名旁的放大镜，查找卫星影像。'
+  $('#search').disabled = pending
 }
 
 function renderStudies() {
@@ -283,6 +289,10 @@ function advance(signal, index, info, duration, end=100) {
 let search
 async function runSearch() {
   if(state.index < 0) return
+  if(current().available === false) {
+    notify('该点位已加入地球，影像素材将在后续批次补充')
+    return
+  }
   if(search) {
     search.abort()
     return

@@ -1,0 +1,2051 @@
+[
+  {
+    "id": "13",
+    "name": "瓦特纳冰川—斯卡夫塔山",
+    "roman": "Vatnajökull–Skaftafell",
+    "country": "冰岛 · Iceland",
+    "terrain": "冰帽舌 · 黑沙冲积平原",
+    "lat": 63.98,
+    "lon": -16.9,
+    "preferred_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "process": "ice",
+    "recommended_assets": [
+      "B11",
+      "B08",
+      "B04"
+    ],
+    "span_km": 18,
+    "caption": "冰舌从黑色冲积平原边缘伸向海岸。",
+    "item_id": "S2C_MSIL2A_20260912T125301_R138_T28VDR_20260912T143414",
+    "date_utc": "2026-09-12T12:53:01.025000Z",
+    "cloud_cover_pct": 0.009954,
+    "mgrs_tile": "28VDR",
+    "item_bbox": [
+      -17.0464985,
+      63.0279332,
+      -14.8002655,
+      64.0270166
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260912T125301_R138_T28VDR_20260912T143414",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "14",
+    "name": "昆布冰川—珠峰",
+    "roman": "Khumbu Glacier–Everest",
+    "country": "尼泊尔 · Nepal",
+    "terrain": "高山冰川 · 雪峰",
+    "lat": 27.99,
+    "lon": 86.92,
+    "preferred_months": [
+      10,
+      11
+    ],
+    "process": "ice",
+    "recommended_assets": [
+      "B11",
+      "B08",
+      "B04"
+    ],
+    "span_km": 16,
+    "caption": "锯齿状雪峰和冰川脊线交错成高海拔纹理。",
+    "item_id": "S2B_MSIL2A_20251117T044959_R076_T45RVM_20251117T065411",
+    "date_utc": "2025-11-17T04:49:59.024000Z",
+    "cloud_cover_pct": 0.001257,
+    "mgrs_tile": "45RVM",
+    "item_bbox": [
+      85.9736702,
+      27.9333942,
+      87.1001363,
+      28.9282455
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20251117T044959_R076_T45RVM_20251117T065411",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "15",
+    "name": "巴尔托洛冰川",
+    "roman": "Baltoro Glacier",
+    "country": "巴基斯坦 · Pakistan",
+    "terrain": "喀喇昆仑长冰川",
+    "lat": 35.72,
+    "lon": 76.53,
+    "preferred_months": [
+      7,
+      8,
+      9
+    ],
+    "process": "ice",
+    "recommended_assets": [
+      "B11",
+      "B08",
+      "B04"
+    ],
+    "span_km": 18,
+    "caption": "冰碛脊把长冰川切成蓝白相间的河流。",
+    "item_id": "S2B_MSIL2A_20250705T053649_R005_T43SFV_20250705T074307",
+    "date_utc": "2025-07-05T05:36:49.024000Z",
+    "cloud_cover_pct": 0.08132,
+    "mgrs_tile": "43SFV",
+    "item_bbox": [
+      76.0978538,
+      35.1330063,
+      77.3312146,
+      36.1397407
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20250705T053649_R005_T43SFV_20250705T074307",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "16",
+    "name": "佩里托莫雷诺冰川",
+    "roman": "Perito Moreno Glacier",
+    "country": "阿根廷 · Argentina",
+    "terrain": "冰川前缘 · 湖面",
+    "lat": -50.48,
+    "lon": -73.03,
+    "preferred_months": [
+      1,
+      2,
+      3
+    ],
+    "process": "ice",
+    "recommended_assets": [
+      "B11",
+      "B08",
+      "B04"
+    ],
+    "span_km": 16,
+    "caption": "冰川前缘与乳蓝色湖水相接，裂隙清晰可见。",
+    "item_id": "S2B_MSIL2A_20260322T141709_R010_T18FXK_20260322T193555",
+    "date_utc": "2026-03-22T14:17:09.024000Z",
+    "cloud_cover_pct": 1.173234,
+    "mgrs_tile": "18FXK",
+    "item_bbox": [
+      -73.6148416,
+      -50.6311259,
+      -72.0351377,
+      -49.6157347
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260322T141709_R010_T18FXK_20260322T193555",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "17",
+    "name": "伊卢利萨特冰峡湾",
+    "roman": "Ilulissat Icefjord",
+    "country": "格陵兰 · Greenland",
+    "terrain": "漂浮冰山 · 峡湾海岸",
+    "lat": 69.2,
+    "lon": -49.8,
+    "preferred_months": [
+      6,
+      7,
+      8
+    ],
+    "process": "ice",
+    "recommended_assets": [
+      "B11",
+      "B08",
+      "B04"
+    ],
+    "span_km": 18,
+    "caption": "密集冰山在深蓝峡湾出口铺成白色群岛。",
+    "item_id": "S2B_MSIL2A_20240717T152809_R111_T22WEB_20240717T201713",
+    "date_utc": "2024-07-17T15:28:09.024000Z",
+    "cloud_cover_pct": 0.021619,
+    "mgrs_tile": "22WEB",
+    "item_bbox": [
+      -51.0005096,
+      68.4139267,
+      -48.2050631,
+      69.4096405
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240717T152809_R111_T22WEB_20240717T201713",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "18",
+    "name": "德纳里山冰川群",
+    "roman": "Denali Glaciers",
+    "country": "美国 · United States",
+    "terrain": "高山冰川 · 宽谷",
+    "lat": 63.07,
+    "lon": -151,
+    "preferred_months": [
+      6,
+      7,
+      8
+    ],
+    "process": "ice",
+    "recommended_assets": [
+      "B11",
+      "B08",
+      "B04"
+    ],
+    "span_km": 20,
+    "caption": "阿拉斯加山谷里的冰川像银色羽脉分叉。",
+    "item_id": "S2C_MSIL2A_20260730T213531_R086_T05VNL_20260731T003908",
+    "date_utc": "2026-07-30T21:35:31.025000Z",
+    "cloud_cover_pct": 0.484977,
+    "mgrs_tile": "05VNL",
+    "item_bbox": [
+      -152.9369499,
+      63.0251146,
+      -150.7544285,
+      64.0210502
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260730T213531_R086_T05VNL_20260731T003908",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "19",
+    "name": "阿空加瓜山",
+    "roman": "Aconcagua",
+    "country": "阿根廷 · Argentina",
+    "terrain": "干旱高山 · 季节积雪",
+    "lat": -32.65,
+    "lon": -70.01,
+    "preferred_months": [
+      12,
+      1,
+      2
+    ],
+    "process": "ice",
+    "recommended_assets": [
+      "B11",
+      "B08",
+      "B04"
+    ],
+    "span_km": 20,
+    "caption": "赭色安第斯山脊托起一片季节性雪冠。",
+    "item_id": "S2B_MSIL2A_20240217T143749_R096_T19HCD_20240217T201142",
+    "date_utc": "2024-02-17T14:37:49.024000Z",
+    "cloud_cover_pct": 0.002084,
+    "mgrs_tile": "19HCD",
+    "item_bbox": [
+      -71.1532166,
+      -33.52397858,
+      -69.96053496,
+      -32.51932767
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240217T143749_R096_T19HCD_20240217T201142",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "21",
+    "name": "梅尔祖卡—尔格切比",
+    "roman": "Merzouga–Erg Chebbi",
+    "country": "摩洛哥 · Morocco",
+    "terrain": "撒哈拉沙丘",
+    "lat": 31.12,
+    "lon": -4.01,
+    "preferred_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "process": "dry",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 20,
+    "caption": "橙色沙丘的阴影把风纹刻成一排排波浪。",
+    "item_id": "S2A_MSIL2A_20240103T110441_R094_T30RUV_20240103T161146",
+    "date_utc": "2024-01-03T11:04:41.024000Z",
+    "cloud_cover_pct": 0,
+    "mgrs_tile": "30RUV",
+    "item_bbox": [
+      -5.10849403,
+      30.62807084,
+      -3.94349077,
+      31.63200421
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20240103T110441_R094_T30RUV_20240103T161146",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "22",
+    "name": "瓦迪拉姆",
+    "roman": "Wadi Rum",
+    "country": "约旦 · Jordan",
+    "terrain": "红色砂岩孤峰 · 沙地",
+    "lat": 29.65,
+    "lon": 35.55,
+    "preferred_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "process": "dry",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 10,
+    "item_id": "S2A_MSIL2A_20251028T082601_R121_T36RYT_20251028T103617",
+    "date_utc": "2025-10-28T08:26:01.024000Z",
+    "cloud_cover_pct": 0,
+    "mgrs_tile": "36RYT",
+    "item_bbox": [
+      35.065712,
+      29.4306736,
+      36.0254053,
+      29.8142615
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20251028T082601_R121_T36RYT_20251028T103617",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "23",
+    "name": "阿塔卡马月亮谷",
+    "roman": "Valle de la Luna",
+    "country": "智利 · Chile",
+    "terrain": "盐壳 · 风蚀裸岩",
+    "lat": -22.94,
+    "lon": -68.25,
+    "preferred_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "process": "dry",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 18,
+    "caption": "盐壳、褶皱山脊和风蚀丘组成一幅赭红地貌图。",
+    "item_id": "S2A_MSIL2A_20250708T143801_R096_T19KEQ_20250708T230710",
+    "date_utc": "2025-07-08T14:38:01.024000Z",
+    "cloud_cover_pct": 0.088582,
+    "mgrs_tile": "19KEQ",
+    "item_bbox": [
+      -69.0001952,
+      -23.2644775,
+      -67.926675,
+      -22.6029424
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20250708T143801_R096_T19KEQ_20250708T230710",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "24",
+    "name": "乌鲁鲁—卡塔丘塔",
+    "roman": "Uluru–Kata Tjuta",
+    "country": "澳大利亚 · Australia",
+    "terrain": "红色巨岩 · 干旱平原",
+    "lat": -25.34,
+    "lon": 131.04,
+    "preferred_months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "process": "dry",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 20,
+    "caption": "孤立红岩和环形山群落在赭色荒原上。",
+    "item_id": "S2A_MSIL2A_20240502T011731_R088_T52JFS_20240502T061815",
+    "date_utc": "2024-05-02T01:17:31.024000Z",
+    "cloud_cover_pct": 0,
+    "mgrs_tile": "52JFS",
+    "item_bbox": [
+      130.5912543,
+      -26.2978219,
+      131.1013118,
+      -25.3014624
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20240502T011731_R088_T52JFS_20240502T061815",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "25",
+    "name": "卢特沙漠卡卢特",
+    "roman": "Kaluts, Lut Desert",
+    "country": "伊朗 · Iran",
+    "terrain": "风蚀雅丹 · 裸地褶皱",
+    "lat": 30.59,
+    "lon": 58.06,
+    "preferred_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "process": "dry",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 20,
+    "caption": "雅丹脊线像被风雕刻的褶皱布面。",
+    "item_id": "S2B_MSIL2A_20240123T065159_R020_T40REU_20240123T102503",
+    "date_utc": "2024-01-23T06:51:59.024000Z",
+    "cloud_cover_pct": 0,
+    "mgrs_tile": "40REU",
+    "item_bbox": [
+      56.99979108,
+      29.73733482,
+      58.14665882,
+      30.73307003
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240123T065159_R020_T40REU_20240123T102503",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "26",
+    "name": "巴丹吉林沙漠",
+    "roman": "Badain Jaran Desert",
+    "country": "中国 · China",
+    "terrain": "高大沙丘 · 沙丘湖",
+    "lat": 39.8,
+    "lon": 102.4,
+    "preferred_months": [
+      4,
+      5,
+      9,
+      10
+    ],
+    "process": "dry",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 22,
+    "caption": "金色沙丘之间嵌着一串深蓝色沙丘湖。",
+    "item_id": "S2B_MSIL2A_20251013T035619_R004_T47TQE_20251013T074809",
+    "date_utc": "2025-10-13T03:56:19.024000Z",
+    "cloud_cover_pct": 0.00002,
+    "mgrs_tile": "47TQE",
+    "item_bbox": [
+      101.3301855,
+      39.6055476,
+      102.6603457,
+      40.6266494
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20251013T035619_R004_T47TQE_20251013T074809",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "27",
+    "name": "乌尤尼盐沼",
+    "roman": "Salar de Uyuni",
+    "country": "玻利维亚 · Bolivia",
+    "terrain": "盐壳多边形 · 高原",
+    "lat": -20.13,
+    "lon": -67.49,
+    "preferred_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "process": "dry",
+    "recommended_assets": [
+      "B12",
+      "B08",
+      "B04"
+    ],
+    "span_km": 12,
+    "caption": "干季盐壳纹理与浅色盐盘铺开，细小的地表脉络从湖心向外分叉。",
+    "item_id": "S2C_MSIL2A_20260919T143741_R096_T19KFT_20260919T174907",
+    "date_utc": "2026-09-19T14:37:41.025000Z",
+    "cloud_cover_pct": 0.256904,
+    "mgrs_tile": "19KFT",
+    "item_bbox": [
+      -68.044701,
+      -20.8853661,
+      -66.9832822,
+      -19.8846051
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260919T143741_R096_T19KFT_20260919T174907",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/tiles/WebMercatorQuad",
+    "rescale_max": 11000,
+    "quality_check": {
+      "asset": "SCL",
+      "sample_point": [
+        -67.49,
+        -20.13
+      ],
+      "scl_class": 5,
+      "class_name": "非植被地表",
+      "note": "中心点不是云/云影；浅色为高反射盐壳。整景云量0.26%。",
+      "scope": "single center point; eo:cloud_cover is scene-level"
+    }
+  },
+  {
+    "id": "28",
+    "name": "圣灵群岛—大堡礁",
+    "roman": "Whitsundays–Great Barrier Reef",
+    "country": "澳大利亚 · Australia",
+    "terrain": "珊瑚礁 · 浅海沙洲",
+    "lat": -20.27,
+    "lon": 149.03,
+    "preferred_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "process": "water",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 16,
+    "caption": "青蓝浅滩、珊瑚礁和岛链像水中的羽毛。",
+    "item_id": "S2B_MSIL2A_20240618T002059_R116_T55KGT_20240618T052139",
+    "date_utc": "2024-06-18T00:20:59.024000Z",
+    "cloud_cover_pct": 0.003875,
+    "mgrs_tile": "55KGT",
+    "item_bbox": [
+      148.9099185,
+      -20.8772656,
+      149.9767697,
+      -19.87131
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240618T002059_R116_T55KGT_20240618T052139",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "29",
+    "name": "下龙湾",
+    "roman": "Ha Long Bay",
+    "country": "越南 · Vietnam",
+    "terrain": "喀斯特海岛 · 海湾",
+    "lat": 20.91,
+    "lon": 107.08,
+    "preferred_months": [
+      10,
+      11
+    ],
+    "process": "water",
+    "recommended_assets": [
+      "B04",
+      "B03",
+      "B02"
+    ],
+    "span_km": 16,
+    "caption": "石灰岩海岛密集地落在弯曲的海湾水道里。",
+    "item_id": "S2A_MSIL2A_20241011T031641_R118_T48QYJ_20241011T063203",
+    "date_utc": "2024-10-11T03:16:41.024000Z",
+    "cloud_cover_pct": 0.06567,
+    "mgrs_tile": "48QYJ",
+    "item_bbox": [
+      106.9199351,
+      20.6856572,
+      107.9932017,
+      21.6921513
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20241011T031641_R118_T48QYJ_20241011T063203",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "30",
+    "name": "罗弗敦群岛雷讷峡湾",
+    "roman": "Reinefjord, Lofoten",
+    "country": "挪威 · Norway",
+    "terrain": "冰蚀尖峰 · 峡湾",
+    "lat": 67.93,
+    "lon": 13.1,
+    "preferred_months": [
+      6,
+      7,
+      8
+    ],
+    "process": "water",
+    "recommended_assets": [
+      "B04",
+      "B03",
+      "B02"
+    ],
+    "span_km": 16,
+    "caption": "尖峰、深蓝峡湾和小岛组成北极海岸的折线。",
+    "item_id": "S2C_MSIL2A_20250716T105641_R094_T32WPA_20250716T144322",
+    "date_utc": "2025-07-16T10:56:41.025000Z",
+    "cloud_cover_pct": 0.001493,
+    "mgrs_tile": "32WPA",
+    "item_bbox": [
+      11.3431637,
+      67.4533122,
+      14.1045641,
+      68.4948252
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20250716T105641_R094_T32WPA_20250716T144322",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "31",
+    "name": "圣托里尼火山口海岸",
+    "roman": "Santorini Caldera Coast",
+    "country": "希腊 · Greece",
+    "terrain": "火山岛 · 深水海湾",
+    "lat": 36.39,
+    "lon": 25.46,
+    "preferred_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "process": "water",
+    "recommended_assets": [
+      "B04",
+      "B03",
+      "B02"
+    ],
+    "span_km": 12,
+    "caption": "弧形火山岛围住一枚浓蓝色海湾。",
+    "item_id": "S2B_MSIL2A_20260531T085549_R007_T35SLA_20260531T130423",
+    "date_utc": "2026-05-31T08:55:49.024000Z",
+    "cloud_cover_pct": 0.004621,
+    "mgrs_tile": "35SLA",
+    "item_bbox": [
+      24.7548268,
+      36.0361677,
+      25.998548,
+      37.0422472
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260531T085549_R007_T35SLA_20260531T130423",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/tiles/WebMercatorQuad",
+    "quality_check": {
+      "asset": "SCL",
+      "sample_point": [
+        25.46,
+        36.39
+      ],
+      "scl_class": 5,
+      "class_name": "非植被地表",
+      "note": "中心点不是云/云影。整景云量低于0.01%。",
+      "scope": "single center point; eo:cloud_cover is scene-level"
+    }
+  },
+  {
+    "id": "32",
+    "name": "宁加洛礁—开普山脉",
+    "roman": "Ningaloo Reef–Cape Range",
+    "country": "澳大利亚 · Australia",
+    "terrain": "贴岸珊瑚礁 · 干旱海岸",
+    "lat": -22.1,
+    "lon": 113.9,
+    "preferred_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "process": "water",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 16,
+    "caption": "浅海珊瑚礁贴着干旱海岸延展成蓝绿条带。",
+    "item_id": "S2B_MSIL2A_20240401T024319_R003_T49KGR_20240401T074420",
+    "date_utc": "2024-04-01T02:43:19.024000Z",
+    "cloud_cover_pct": 0.001506,
+    "mgrs_tile": "49KGR",
+    "item_bbox": [
+      112.932793,
+      -22.6835528,
+      114.0142635,
+      -21.6763989
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240401T024319_R003_T49KGR_20240401T074420",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "33",
+    "name": "索科特拉岛",
+    "roman": "Socotra",
+    "country": "也门 · Yemen",
+    "terrain": "孤立岛屿 · 崎岖海岸",
+    "lat": 12.5,
+    "lon": 53.9,
+    "preferred_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "process": "water",
+    "recommended_assets": [
+      "B04",
+      "B03",
+      "B02"
+    ],
+    "span_km": 20,
+    "caption": "孤岛海岸、裸岩和稀疏植被形成独特斑块。",
+    "item_id": "S2B_MSIL2A_20250206T064949_R020_T39PZP_20250206T085119",
+    "date_utc": "2025-02-06T06:49:49.024000Z",
+    "cloud_cover_pct": 0.092803,
+    "mgrs_tile": "39PZP",
+    "item_bbox": [
+      53.7512779,
+      11.6546813,
+      54.3115218,
+      12.650225
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20250206T064949_R020_T39PZP_20250206T085119",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "34",
+    "name": "桑给巴尔东岸礁湖",
+    "roman": "Zanzibar East Coast",
+    "country": "坦桑尼亚 · Tanzania",
+    "terrain": "珊瑚礁 · 潮间带",
+    "lat": -6.15,
+    "lon": 39.2,
+    "preferred_months": [
+      1,
+      2
+    ],
+    "process": "water",
+    "recommended_assets": [
+      "B04",
+      "B03",
+      "B02"
+    ],
+    "span_km": 16,
+    "caption": "潮间带沙洲和珊瑚浅礁把海水分成多种青绿色。",
+    "item_id": "S2A_MSIL2A_20240529T074541_R049_T37MEP_20240529T122854",
+    "date_utc": "2024-05-29T07:45:41.024000Z",
+    "cloud_cover_pct": 0.818528,
+    "mgrs_tile": "37MEP",
+    "item_bbox": [
+      38.9998191,
+      -6.4215139,
+      39.9926332,
+      -5.4274131
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20240529T074541_R049_T37MEP_20240529T122854",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "35",
+    "name": "芬迪湾潮滩",
+    "roman": "Bay of Fundy Tidal Flats",
+    "country": "加拿大 · Canada",
+    "terrain": "潮间带 · 河口沙洲",
+    "lat": 45.1,
+    "lon": -64.4,
+    "preferred_months": [
+      7,
+      8
+    ],
+    "process": "water",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 20,
+    "caption": "宽阔潮滩和河口水道绘出柔软的棕蓝色纹理。",
+    "item_id": "S2B_MSIL2A_20240830T151649_R025_T20TLQ_20240830T204350",
+    "date_utc": "2024-08-30T15:16:49.024000Z",
+    "cloud_cover_pct": 0.00005,
+    "mgrs_tile": "20TLQ",
+    "item_bbox": [
+      -65.5431395,
+      44.1379967,
+      -64.1280813,
+      45.1480732
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240830T151649_R025_T20TLQ_20240830T204350",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "36",
+    "name": "奥卡万戈三角洲",
+    "roman": "Okavango Delta",
+    "country": "博茨瓦纳 · Botswana",
+    "terrain": "内流三角洲 · 洪泛草地",
+    "lat": -19.3,
+    "lon": 22.85,
+    "preferred_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "process": "wet",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 20,
+    "caption": "分汊水道在洪泛草地中织出蓝绿色迷宫。",
+    "item_id": "S2A_MSIL2A_20250620T082021_R121_T34KFD_20250620T120724",
+    "date_utc": "2025-06-20T08:20:21.024000Z",
+    "cloud_cover_pct": 0,
+    "mgrs_tile": "34KFD",
+    "item_bbox": [
+      21.9500289,
+      -19.9822305,
+      23.0049843,
+      -18.9817932
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20250620T082021_R121_T34KFD_20250620T120724",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "37",
+    "name": "潘塔纳尔湿地",
+    "roman": "Pantanal Wetlands",
+    "country": "巴西 · Brazil",
+    "terrain": "季节湿地 · 河汊",
+    "lat": -17.8,
+    "lon": -56.6,
+    "preferred_months": [
+      7,
+      8,
+      9
+    ],
+    "process": "wet",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 22,
+    "caption": "河汊、湿地和草地像一张不断变化的水网。",
+    "item_id": "S2C_MSIL2A_20260808T135701_R067_T21KWA_20260808T181410",
+    "date_utc": "2026-08-08T13:57:01.024000Z",
+    "cloud_cover_pct": 0.001699,
+    "mgrs_tile": "21KWA",
+    "item_bbox": [
+      -57.0001891,
+      -18.1769249,
+      -55.9620181,
+      -17.181809
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260808T135701_R067_T21KWA_20260808T181410",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "38",
+    "name": "亚马孙河会水",
+    "roman": "Meeting of Waters, Amazon",
+    "country": "巴西 · Brazil",
+    "terrain": "双色河流 · 洪泛林",
+    "lat": -3.13,
+    "lon": -59.9,
+    "preferred_months": [
+      8,
+      9,
+      10
+    ],
+    "process": "wet",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 18,
+    "caption": "两种颜色的巨河在城市边缘并行而流。",
+    "item_id": "S2A_MSIL2A_20260826T142051_R010_T20MRB_20260827T000212",
+    "date_utc": "2026-08-26T14:20:51.024000Z",
+    "cloud_cover_pct": 0.053788,
+    "mgrs_tile": "20MRB",
+    "item_bbox": [
+      -60.2996663,
+      -3.7034039,
+      -59.3123153,
+      -2.7085354
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260826T142051_R010_T20MRB_20260827T000212",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "39",
+    "name": "多瑙河三角洲",
+    "roman": "Danube Delta",
+    "country": "罗马尼亚 · Romania",
+    "terrain": "分汊水网 · 芦苇湿地",
+    "lat": 45.16,
+    "lon": 29.52,
+    "preferred_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "process": "wet",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 20,
+    "caption": "分汊河流、湖泊和芦苇岛拼成细密水网。",
+    "item_id": "S2A_MSIL2A_20240824T085551_R007_T35TPL_20240824T151452",
+    "date_utc": "2024-08-24T08:55:51.024000Z",
+    "cloud_cover_pct": 0.000491,
+    "mgrs_tile": "35TPL",
+    "item_bbox": [
+      28.2700757,
+      45.0341901,
+      29.7105441,
+      46.0462655
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20240824T085551_R007_T35TPL_20240824T151452",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "40",
+    "name": "贝加尔湖奥利洪岛",
+    "roman": "Olkhon–Maloye More",
+    "country": "俄罗斯 · Russia",
+    "terrain": "深水湖 · 岛屿岸线",
+    "lat": 53.15,
+    "lon": 107.4,
+    "preferred_months": [
+      8,
+      9
+    ],
+    "process": "water",
+    "recommended_assets": [
+      "B04",
+      "B03",
+      "B02"
+    ],
+    "span_km": 20,
+    "caption": "深蓝湖面、半岛和草原岸线形成强烈的色块对比。",
+    "item_id": "S2C_MSIL2A_20260913T035531_R004_T48UXD_20260913T072012",
+    "date_utc": "2026-09-13T03:55:31.025000Z",
+    "cloud_cover_pct": 0.000249,
+    "mgrs_tile": "48UXD",
+    "item_bbox": [
+      106.4649804,
+      52.222566,
+      108.1417699,
+      53.2402083
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260913T035531_R004_T48UXD_20260913T072012",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "41",
+    "name": "图尔卡纳湖",
+    "roman": "Lake Turkana",
+    "country": "肯尼亚 · Kenya",
+    "terrain": "沙漠湖 · 火山岛",
+    "lat": 3.5,
+    "lon": 36,
+    "preferred_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "process": "wet",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 16,
+    "caption": "沙漠高原环抱碧绿色湖面，火山岛点缀在湖中。",
+    "item_id": "S2B_MSIL2A_20260719T074609_R135_T36NZJ_20260719T101630",
+    "date_utc": "2026-07-19T07:46:09.024000Z",
+    "cloud_cover_pct": 0.001659,
+    "mgrs_tile": "36NZJ",
+    "item_bbox": [
+      35.6976528,
+      2.6202387,
+      36.6873236,
+      3.6150237
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260719T074609_R135_T36NZJ_20260719T101630",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/tiles/WebMercatorQuad",
+    "quality_check": {
+      "asset": "SCL",
+      "sample_point": [
+        36,
+        3.5
+      ],
+      "scl_class": 6,
+      "class_name": "水体",
+      "note": "中心点分类为湖水。整景云量低于0.01%。",
+      "scope": "single center point; eo:cloud_cover is scene-level"
+    }
+  },
+  {
+    "id": "42",
+    "name": "卡蒂坦达—艾尔湖",
+    "roman": "Kati Thanda–Lake Eyre",
+    "country": "澳大利亚 · Australia",
+    "terrain": "内陆盐湖 · 盐壳",
+    "lat": -28.4,
+    "lon": 137.4,
+    "preferred_months": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "process": "wet",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 20,
+    "caption": "雨季水面和浅色盐壳在湖盆中勾出不规则的明暗边界。",
+    "item_id": "S2B_MSIL2A_20260322T005659_R002_T53JQJ_20260322T033828",
+    "date_utc": "2026-03-22T00:56:59.024000Z",
+    "cloud_cover_pct": 0.67537,
+    "mgrs_tile": "53JQJ",
+    "item_bbox": [
+      137.0336596,
+      -29.0003366,
+      138.1616447,
+      -27.9888055
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260322T005659_R002_T53JQJ_20260322T033828",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/tiles/WebMercatorQuad",
+    "rescale_max": 7000,
+    "quality_check": {
+      "asset": "SCL",
+      "sample_point": [
+        137.4,
+        -28.4
+      ],
+      "scl_class": 6,
+      "class_name": "水体",
+      "note": "中心点分类为湖水，不是云/云影；浅绿带为水体与沉积物变化。整景云量0.68%。",
+      "scope": "single center point; eo:cloud_cover is scene-level"
+    }
+  },
+  {
+    "id": "43",
+    "name": "密西西比河鸟足状河口",
+    "roman": "Mississippi Bird’s Foot Delta",
+    "country": "美国 · United States",
+    "terrain": "分汊河口 · 海岸沼泽",
+    "lat": 29.2,
+    "lon": -89.4,
+    "preferred_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "process": "wet",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 20,
+    "caption": "河道像手指一样伸入海岸沉积和湿地。",
+    "item_id": "S2B_MSIL2A_20240206T163449_R083_T16RBT_20240206T230423",
+    "date_utc": "2024-02-06T16:34:49.024000Z",
+    "cloud_cover_pct": 0.003206,
+    "mgrs_tile": "16RBT",
+    "item_bbox": [
+      -90.1035368,
+      28.8044452,
+      -88.9495082,
+      29.8158012
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240206T163449_R083_T16RBT_20240206T230423",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "44",
+    "name": "孙德尔本斯三角洲",
+    "roman": "Sundarbans Delta",
+    "country": "孟加拉国 · Bangladesh",
+    "terrain": "红树林潮汐河网",
+    "lat": 21.9,
+    "lon": 89.1,
+    "preferred_months": [
+      12,
+      1,
+      2
+    ],
+    "process": "wet",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 20,
+    "caption": "红树林和潮汐河道组成一幅墨绿色的网格。",
+    "item_id": "S2A_MSIL2A_20240208T043941_R033_T45QYE_20240208T091951",
+    "date_utc": "2024-02-08T04:39:41.024000Z",
+    "cloud_cover_pct": 0.000199,
+    "mgrs_tile": "45QYE",
+    "item_bbox": [
+      88.9316174,
+      21.5995632,
+      89.4738932,
+      22.5952529
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20240208T043941_R033_T45QYE_20240208T091951",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "45",
+    "name": "霍卢赫劳恩熔岩原",
+    "roman": "Holuhraun Lava Field",
+    "country": "冰岛 · Iceland",
+    "terrain": "新生熔岩流 · 冰川河",
+    "lat": 64.87,
+    "lon": -16.83,
+    "preferred_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "process": "volcano",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 18,
+    "caption": "黑色熔岩、灰色荒原和冰川河流形成冷暖对照。",
+    "item_id": "S2C_MSIL2A_20250821T130321_R038_T28WDT_20250821T155157",
+    "date_utc": "2025-08-21T13:03:21.025000Z",
+    "cloud_cover_pct": 0,
+    "mgrs_tile": "28WDT",
+    "item_bbox": [
+      -17.1879175,
+      64.8214388,
+      -15.324615,
+      65.8179333
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20250821T130321_R038_T28WDT_20250821T155157",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "46",
+    "name": "达洛尔—达纳基勒洼地",
+    "roman": "Dallol–Danakil Depression",
+    "country": "埃塞俄比亚 · Ethiopia",
+    "terrain": "盐丘 · 热液色斑",
+    "lat": 14.24,
+    "lon": 40.3,
+    "preferred_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "process": "volcano",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 18,
+    "caption": "盐丘与热液沉积在沙漠里留下柠檬黄和铜绿斑块。",
+    "item_id": "S2C_MSIL2A_20251203T074311_R092_T37PFR_20251203T113611",
+    "date_utc": "2025-12-03T07:43:11.025000Z",
+    "cloud_cover_pct": 0.002804,
+    "mgrs_tile": "37PFR",
+    "item_bbox": [
+      39.9239229,
+      13.4725398,
+      40.9464047,
+      14.4710005
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20251203T074311_R092_T37PFR_20251203T113611",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "47",
+    "name": "基拉韦厄火山",
+    "roman": "Kīlauea",
+    "country": "美国 · United States",
+    "terrain": "火山口 · 熔岩原",
+    "lat": 19.42,
+    "lon": -155.27,
+    "preferred_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "process": "volcano",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 16,
+    "caption": "火山口和黑色熔岩原在热带植被中形成深色环带。",
+    "item_id": "S2B_MSIL2A_20250804T205939_R014_T04QHG_20250804T224019",
+    "date_utc": "2025-08-04T20:59:39.024000Z",
+    "cloud_cover_pct": 6.409562,
+    "mgrs_tile": "04QHG",
+    "item_bbox": [
+      -156.0008077,
+      18.8634633,
+      -155.088569,
+      19.8664663
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20250804T205939_R014_T04QHG_20250804T224019",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "48",
+    "name": "埃特纳火山",
+    "roman": "Mount Etna",
+    "country": "意大利 · Italy",
+    "terrain": "层状火山 · 农田边缘",
+    "lat": 37.75,
+    "lon": 14.99,
+    "preferred_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "process": "volcano",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 18,
+    "caption": "熔岩流、火山锥和山脚农田组成清晰的同心层。",
+    "item_id": "S2B_MSIL2A_20240715T094549_R079_T33SVB_20240715T135442",
+    "date_utc": "2024-07-15T09:45:49.024000Z",
+    "cloud_cover_pct": 0.001088,
+    "mgrs_tile": "33SVB",
+    "item_bbox": [
+      13.8614709,
+      36.9525649,
+      15.111086,
+      37.9475371
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240715T094549_R079_T33SVB_20240715T135442",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "49",
+    "name": "布罗莫—腾格尔火山口",
+    "roman": "Bromo–Tengger Caldera",
+    "country": "印度尼西亚 · Indonesia",
+    "terrain": "火山口 · 火山灰海",
+    "lat": -7.94,
+    "lon": 112.95,
+    "preferred_months": [
+      7,
+      8,
+      9
+    ],
+    "process": "volcano",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 16,
+    "caption": "灰色火山灰海中升起数枚黑色火山锥。",
+    "item_id": "S2B_MSIL2A_20240812T022539_R046_T49MGM_20240812T062557",
+    "date_utc": "2024-08-12T02:25:39.024000Z",
+    "cloud_cover_pct": 0.215202,
+    "mgrs_tile": "49MGM",
+    "item_bbox": [
+      112.8110171,
+      -8.2263981,
+      113.8113531,
+      -7.2286496
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240812T022539_R046_T49MGM_20240812T062557",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "50",
+    "name": "兰萨罗特蒂曼法亚",
+    "roman": "Timanfaya, Lanzarote",
+    "country": "西班牙 · Spain",
+    "terrain": "黑色熔岩地 · 火山锥",
+    "lat": 29,
+    "lon": -13.75,
+    "preferred_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "process": "volcano",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 18,
+    "caption": "黑色熔岩、赭红火山锥和干旱海岸紧密相邻。",
+    "item_id": "S2B_MSIL2A_20240715T113319_R080_T28RFT_20240715T170157",
+    "date_utc": "2024-07-15T11:33:19.024000Z",
+    "cloud_cover_pct": 0.011596,
+    "mgrs_tile": "28RFT",
+    "item_bbox": [
+      -13.9749528,
+      28.8223311,
+      -12.8290593,
+      29.8264128
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240715T113319_R080_T28RFT_20240715T170157",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "51",
+    "name": "樱岛火山—鹿儿岛湾",
+    "roman": "Sakurajima–Kagoshima Bay",
+    "country": "日本 · Japan",
+    "terrain": "活火山半岛 · 城市海湾",
+    "lat": 31.58,
+    "lon": 130.66,
+    "preferred_months": [
+      1,
+      2,
+      3
+    ],
+    "process": "volcano",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 16,
+    "caption": "活火山半岛伸进深蓝海湾，灰白火山灰纹理可见。",
+    "item_id": "S2C_MSIL2A_20250214T015821_R060_T52RFV_20250214T054610",
+    "date_utc": "2025-02-14T01:58:21.025000Z",
+    "cloud_cover_pct": 0.022555,
+    "mgrs_tile": "52RFV",
+    "item_bbox": [
+      130.0435717,
+      30.6263903,
+      131.2117462,
+      31.6311926
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20250214T015821_R060_T52RFV_20250214T054610",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "52",
+    "name": "利瑟郁金香田",
+    "roman": "Lisse Tulip Fields",
+    "country": "荷兰 · Netherlands",
+    "terrain": "花田条带 · 圩田渠系",
+    "lat": 52.25,
+    "lon": 4.55,
+    "preferred_months": [
+      4
+    ],
+    "process": "urban",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 14,
+    "caption": "春季花田的彩色长条与笔直水渠构成几何画面。",
+    "item_id": "S2C_MSIL2A_20250404T104641_R051_T31UFT_20250404T165423",
+    "date_utc": "2025-04-04T10:46:41.025000Z",
+    "cloud_cover_pct": 0.026709,
+    "mgrs_tile": "31UFT",
+    "item_bbox": [
+      4.4361206,
+      51.3245234,
+      6.0777579,
+      52.3413551
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20250404T104641_R051_T31UFT_20250404T165423",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "53",
+    "name": "安达卢西亚橄榄园",
+    "roman": "Andalusian Olive Groves",
+    "country": "西班牙 · Spain",
+    "terrain": "规则橄榄林 · 丘陵",
+    "lat": 37.18,
+    "lon": -4.5,
+    "preferred_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "process": "urban",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 16,
+    "caption": "规则排列的橄榄林覆盖起伏丘陵，像密集的点阵。",
+    "item_id": "S2C_MSIL2A_20260731T105621_R094_T30SUG_20260731T144309",
+    "date_utc": "2026-07-31T10:56:21.025000Z",
+    "cloud_cover_pct": 0.00039,
+    "mgrs_tile": "30SUG",
+    "item_bbox": [
+      -5.2666622,
+      36.9366419,
+      -4.0131251,
+      37.9431112
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260731T105621_R094_T30SUG_20260731T144309",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/tiles/WebMercatorQuad",
+    "quality_check": {
+      "asset": "SCL",
+      "sample_point": [
+        -4.5,
+        37.18
+      ],
+      "scl_class": 5,
+      "class_name": "非植被地表",
+      "note": "中心点不是云/云影。整景云量低于0.01%。",
+      "scope": "single center point; eo:cloud_cover is scene-level"
+    }
+  },
+  {
+    "id": "54",
+    "name": "湄公河三角洲农田",
+    "roman": "Mekong Delta Farmland",
+    "country": "越南 · Vietnam",
+    "terrain": "稻田 · 河渠聚落",
+    "lat": 10.03,
+    "lon": 105.79,
+    "preferred_months": [
+      2,
+      3,
+      4
+    ],
+    "process": "urban",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 18,
+    "caption": "密集河渠把水稻田和聚落切成细小的绿色单元。",
+    "item_id": "S2B_MSIL2A_20240320T031519_R118_T48PWS_20240320T081255",
+    "date_utc": "2024-03-20T03:15:19.024000Z",
+    "cloud_cover_pct": 0.427991,
+    "mgrs_tile": "48PWS",
+    "item_bbox": [
+      104.99981701,
+      9.86092309,
+      106.00436821,
+      10.85548122
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240320T031519_R118_T48PWS_20240320T081255",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "55",
+    "name": "加州中央谷地",
+    "roman": "California Central Valley",
+    "country": "美国 · United States",
+    "terrain": "大型灌溉农田",
+    "lat": 36.55,
+    "lon": -120.2,
+    "preferred_months": [
+      5,
+      6
+    ],
+    "process": "urban",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 22,
+    "caption": "圆形灌溉田和矩形农田铺开成一张几何地图。",
+    "item_id": "S2A_MSIL2A_20240629T183921_R070_T10SGF_20240630T032638",
+    "date_utc": "2024-06-29T18:39:21.024000Z",
+    "cloud_cover_pct": 0.000375,
+    "mgrs_tile": "10SGF",
+    "item_bbox": [
+      -120.7805265,
+      36.007451,
+      -119.5194145,
+      37.0252843
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20240629T183921_R070_T10SGF_20240630T032638",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "56",
+    "name": "爱荷华玉米带",
+    "roman": "Iowa Corn Belt",
+    "country": "美国 · United States",
+    "terrain": "矩形农田 · 作物纹理",
+    "lat": 42.03,
+    "lon": -93.62,
+    "preferred_months": [
+      8,
+      9
+    ],
+    "process": "urban",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 22,
+    "caption": "盛夏作物把大尺度田块染成有节奏的绿色方格。",
+    "item_id": "S2B_MSIL2A_20250927T165959_R069_T15TVG_20250927T224244",
+    "date_utc": "2025-09-27T16:59:59.024000Z",
+    "cloud_cover_pct": 0.000952,
+    "mgrs_tile": "15TVG",
+    "item_bbox": [
+      -94.2164833,
+      41.4575152,
+      -92.8813058,
+      42.4526297
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20250927T165959_R069_T15TVG_20250927T224244",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "57",
+    "name": "开罗—吉萨城市边缘",
+    "roman": "Cairo–Giza Urban Edge",
+    "country": "埃及 · Egypt",
+    "terrain": "城市 · 尼罗河绿带 · 沙漠",
+    "lat": 29.98,
+    "lon": 31.13,
+    "preferred_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "process": "urban",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 18,
+    "caption": "密集城市纹理在尼罗河绿带和沙漠之间突然收束。",
+    "item_id": "S2B_MSIL2A_20240113T083219_R021_T36RUU_20240113T121520",
+    "date_utc": "2024-01-13T08:32:19.024000Z",
+    "cloud_cover_pct": 0.000823,
+    "mgrs_tile": "36RUU",
+    "item_bbox": [
+      30.91139663,
+      29.72604903,
+      32.06723105,
+      30.72965025
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240113T083219_R021_T36RUU_20240113T121520",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "58",
+    "name": "迪拜棕榈岛",
+    "roman": "Palm Jumeirah, Dubai",
+    "country": "阿联酋 · UAE",
+    "terrain": "人工填海岛 · 城市海岸",
+    "lat": 25.11,
+    "lon": 55.14,
+    "preferred_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "process": "urban",
+    "recommended_assets": [
+      "B04",
+      "B03",
+      "B02"
+    ],
+    "span_km": 14,
+    "caption": "人工棕榈形岛屿和城市海岸线呈现清晰的人造几何。",
+    "item_id": "S2B_MSIL2A_20250318T064629_R020_T40RCN_20250318T092100",
+    "date_utc": "2025-03-18T06:46:29.024000Z",
+    "cloud_cover_pct": 0.022714,
+    "mgrs_tile": "40RCN",
+    "item_bbox": [
+      55.0133786,
+      24.3123019,
+      56.1109684,
+      25.3140101
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20250318T064629_R020_T40RCN_20250318T092100",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "59",
+    "name": "巴西利亚规划城市",
+    "roman": "Brasília",
+    "country": "巴西 · Brazil",
+    "terrain": "放射状道路 · 湖岸绿地",
+    "lat": -15.79,
+    "lon": -47.88,
+    "preferred_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "process": "urban",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 18,
+    "caption": "放射道路、湖岸和绿地拼出一枚现代城市徽章。",
+    "item_id": "S2B_MSIL2A_20260625T133149_R081_T22LHH_20260625T170318",
+    "date_utc": "2026-06-25T13:31:49.024000Z",
+    "cloud_cover_pct": 0.000114,
+    "mgrs_tile": "22LHH",
+    "item_bbox": [
+      -48.2059224,
+      -16.3505294,
+      -47.5800657,
+      -15.3497875
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260625T133149_R081_T22LHH_20260625T170318",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "60",
+    "name": "卡拉雅斯雨林—铁矿地貌",
+    "roman": "Carajás Forest–Iron Range",
+    "country": "巴西 · Brazil",
+    "terrain": "雨林 · 铁矿山脊",
+    "lat": -6.1,
+    "lon": -50.2,
+    "preferred_months": [
+      8,
+      9,
+      10
+    ],
+    "process": "forest",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 20,
+    "caption": "浓密雨林中露出铁红色山脊和采矿裸地。",
+    "item_id": "S2B_MSIL2A_20240817T133839_R124_T22MEU_20240817T173224",
+    "date_utc": "2024-08-17T13:38:39.024000Z",
+    "cloud_cover_pct": 0.000915,
+    "mgrs_tile": "22MEU",
+    "item_bbox": [
+      -50.8536832,
+      -6.421372,
+      -50.0072982,
+      -5.4274131
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240817T133839_R124_T22MEU_20240817T173224",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "61",
+    "name": "刚果盆地桑加森林",
+    "roman": "Sangha Forest",
+    "country": "刚果共和国 · Republic of the Congo",
+    "terrain": "赤道密林 · 河流林",
+    "lat": 2,
+    "lon": 16,
+    "preferred_months": [
+      12,
+      1,
+      2
+    ],
+    "process": "forest",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 24,
+    "caption": "连续深绿森林被银色河道和湿地轻轻切开。",
+    "item_id": "S2A_MSIL2A_20240120T091301_R050_T33NXC_20240120T141246",
+    "date_utc": "2024-01-20T09:13:01.024000Z",
+    "cloud_cover_pct": 0,
+    "mgrs_tile": "33NXC",
+    "item_bbox": [
+      15.89904032,
+      1.72005747,
+      16.83146682,
+      2.71383741
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20240120T091301_R050_T33NXC_20240120T141246",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "62",
+    "name": "京那巴当岸河森林",
+    "roman": "Kinabatangan Forest",
+    "country": "马来西亚 · Malaysia",
+    "terrain": "低地雨林 · 河道",
+    "lat": 5.5,
+    "lon": 118.2,
+    "preferred_months": [
+      3,
+      4
+    ],
+    "process": "forest",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 20,
+    "caption": "蜿蜒河道穿过低地雨林，林地边界十分鲜明。",
+    "item_id": "S2B_MSIL2A_20240720T021539_R003_T50NPM_20240720T071443",
+    "date_utc": "2024-07-20T02:15:39.024000Z",
+    "cloud_cover_pct": 2.063214,
+    "mgrs_tile": "50NPM",
+    "item_bbox": [
+      117.9025276,
+      5.3368331,
+      118.8965658,
+      6.3316865
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240720T021539_R003_T50NPM_20240720T071443",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "63",
+    "name": "西伯利亚针叶林",
+    "roman": "Siberian Taiga",
+    "country": "俄罗斯 · Russia",
+    "terrain": "连续针叶林 · 河流",
+    "lat": 61.5,
+    "lon": 90,
+    "preferred_months": [
+      6,
+      7,
+      8
+    ],
+    "process": "forest",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 28,
+    "caption": "针叶林、河流和烧迹地组成辽阔而细密的绿色纹理。",
+    "item_id": "S2C_MSIL2A_20250707T052711_R105_T46VCP_20250707T084302",
+    "date_utc": "2025-07-07T05:27:11.025000Z",
+    "cloud_cover_pct": 0.000206,
+    "mgrs_tile": "46VCP",
+    "item_bbox": [
+      89.1574343,
+      61.1949732,
+      91.3196877,
+      62.2209238
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20250707T052711_R105_T46VCP_20250707T084302",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "64",
+    "name": "芬兰湖区森林",
+    "roman": "Finnish Lakeland Forests",
+    "country": "芬兰 · Finland",
+    "terrain": "湖泊—岛屿—针叶林",
+    "lat": 62,
+    "lon": 28.5,
+    "preferred_months": [
+      6,
+      7,
+      8
+    ],
+    "process": "forest",
+    "recommended_assets": [
+      "B04",
+      "B03",
+      "B02"
+    ],
+    "span_km": 22,
+    "caption": "湖泊、岛屿和针叶林像一幅蓝绿棋盘。",
+    "item_id": "S2B_MSIL2A_20250614T093029_R136_T35VNJ_20250614T113630",
+    "date_utc": "2025-06-14T09:30:29.024000Z",
+    "cloud_cover_pct": 0.03126,
+    "mgrs_tile": "35VNJ",
+    "item_bbox": [
+      27.1208889,
+      61.2306854,
+      29.1111559,
+      62.2258888
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20250614T093029_R136_T35VNJ_20250614T113630",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "65",
+    "name": "北海道大雪山森林",
+    "roman": "Daisetsuzan Forest",
+    "country": "日本 · Japan",
+    "terrain": "温带林 · 火山高地",
+    "lat": 43.65,
+    "lon": 142.9,
+    "preferred_months": [
+      9,
+      10
+    ],
+    "process": "forest",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 18,
+    "caption": "温带森林围绕火山高地铺开，秋色形成暖色斑块。",
+    "item_id": "S2B_MSIL2A_20250915T011649_R031_T54TXP_20250915T030853",
+    "date_utc": "2025-09-15T01:16:49.024000Z",
+    "cloud_cover_pct": 0.00026,
+    "mgrs_tile": "54TXP",
+    "item_bbox": [
+      142.4653978,
+      43.235601,
+      143.626646,
+      44.237455
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20250915T011649_R031_T54TXP_20250915T030853",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "66",
+    "name": "加州红木国家公园林区",
+    "roman": "Redwood National Park Forests",
+    "country": "美国 · United States",
+    "terrain": "常绿林 · 山谷河网",
+    "lat": 41.4,
+    "lon": -123.9,
+    "preferred_months": [
+      7,
+      8,
+      9
+    ],
+    "process": "forest",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 18,
+    "caption": "沿海常绿林和山谷河网形成深绿的指状纹理。",
+    "item_id": "S2B_MSIL2A_20250923T190019_R013_T10TDL_20250923T225749",
+    "date_utc": "2025-09-23T19:00:19.024000Z",
+    "cloud_cover_pct": 0.001267,
+    "mgrs_tile": "10TDL",
+    "item_bbox": [
+      -124.1994491,
+      40.5567069,
+      -122.8829684,
+      41.5517851
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20250923T190019_R013_T10TDL_20250923T225749",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "67",
+    "name": "伦索伊斯马拉年塞斯国家公园",
+    "roman": "Lençóis Maranhenses",
+    "country": "巴西 · Brazil",
+    "terrain": "白色沙丘 · 季节潟湖",
+    "lat": -2.55,
+    "lon": -43.12,
+    "preferred_months": [
+      7,
+      8,
+      9
+    ],
+    "process": "wet",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 18,
+    "caption": "白色沙丘间散布蓝绿季节潟湖，水与沙勾出细密弧线。",
+    "item_id": "S2A_MSIL2A_20260818T132251_R038_T23MQT_20260818T204614",
+    "date_utc": "2026-08-18T13:22:51.024000Z",
+    "cloud_cover_pct": 0.240526,
+    "mgrs_tile": "23MQT",
+    "item_bbox": [
+      -43.2024169,
+      -2.8012662,
+      -42.2147512,
+      -1.8071274
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260818T132251_R038_T23MQT_20260818T204614",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/tiles/WebMercatorQuad",
+    "rescale_max": 8000,
+    "quality_check": {
+      "asset": "SCL",
+      "sample_point": [
+        -43.12,
+        -2.55
+      ],
+      "scl_class": 5,
+      "class_name": "非植被地表",
+      "note": "中心点不是云/云影。整景云量0.24%。",
+      "scope": "single center point; eo:cloud_cover is scene-level"
+    }
+  },
+  {
+    "id": "68",
+    "name": "萨斯喀彻温针叶林—湖区",
+    "roman": "Saskatchewan Boreal Forests",
+    "country": "加拿大 · Canada",
+    "terrain": "北方针叶林 · 湖泊湿地",
+    "lat": 54,
+    "lon": -105.5,
+    "preferred_months": [
+      7,
+      8
+    ],
+    "process": "forest",
+    "recommended_assets": [
+      "B04",
+      "B03",
+      "B02"
+    ],
+    "span_km": 26,
+    "caption": "针叶林、湖泊和湿地彼此镶嵌成北方蓝绿色拼图。",
+    "item_id": "S2A_MSIL2A_20240710T180921_R084_T13UDV_20240711T032409",
+    "date_utc": "2024-07-10T18:09:21.024000Z",
+    "cloud_cover_pct": 0.012724,
+    "mgrs_tile": "13UDV",
+    "item_bbox": [
+      -106.5313133,
+      53.151778,
+      -104.8505744,
+      54.1480114
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20240710T180921_R084_T13UDV_20240711T032409",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "69",
+    "name": "安第斯南洋杉林",
+    "roman": "Araucaria Forests",
+    "country": "智利 · Chile",
+    "terrain": "南洋杉林 · 火山高地",
+    "lat": -38.7,
+    "lon": -71.7,
+    "preferred_months": [
+      1,
+      2
+    ],
+    "process": "forest",
+    "recommended_assets": [
+      "B08",
+      "B04",
+      "B03"
+    ],
+    "span_km": 18,
+    "caption": "南洋杉林镶嵌在火山高地和开阔草地之间。",
+    "item_id": "S2B_MSIL2A_20260213T142709_R053_T18HYC_20260213T180907",
+    "date_utc": "2026-02-13T14:27:09.024000Z",
+    "cloud_cover_pct": 0,
+    "mgrs_tile": "18HYC",
+    "item_bbox": [
+      -72.1151688,
+      -38.8997704,
+      -71.4291484,
+      -37.8948387
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260213T142709_R053_T18HYC_20260213T180907",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  },
+  {
+    "id": "70",
+    "name": "张掖丹霞",
+    "roman": "Zhangye Danxia",
+    "country": "中国 · China",
+    "terrain": "彩色丹霞 · 裸地山脊",
+    "lat": 38.92,
+    "lon": 100.12,
+    "preferred_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "process": "dry",
+    "recommended_assets": [
+      "B12",
+      "B11",
+      "B04"
+    ],
+    "span_km": 16,
+    "caption": "红黄相间的丹霞脊线像层层叠起的彩色布褶。",
+    "item_id": "S2B_MSIL2A_20250906T040539_R047_T47SND_20250906T061428",
+    "date_utc": "2025-09-06T04:05:39.024000Z",
+    "cloud_cover_pct": 0.003338,
+    "mgrs_tile": "47SND",
+    "item_bbox": [
+      98.9997665,
+      38.754036,
+      100.2812803,
+      39.7502679
+    ],
+    "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20250906T040539_R047_T47SND_20250906T061428",
+    "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png"
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "id": "35",
+  "name": "芬迪湾潮滩",
+  "roman": "Bay of Fundy Tidal Flats",
+  "country": "加拿大 · Canada",
+  "terrain": "潮间带 · 河口沙洲",
+  "lat": 45.1,
+  "lon": -64.4,
+  "preferred_months": [
+    7,
+    8
+  ],
+  "process": "water",
+  "recommended_assets": [
+    "B08",
+    "B04",
+    "B03"
+  ],
+  "span_km": 20,
+  "caption": "宽阔潮滩和河口水道绘出柔软的棕蓝色纹理。",
+  "item_id": "S2B_MSIL2A_20240830T151649_R025_T20TLQ_20240830T204350",
+  "date_utc": "2024-08-30T15:16:49.024000Z",
+  "cloud_cover_pct": 0.00005,
+  "mgrs_tile": "20TLQ",
+  "item_bbox": [
+    -65.5431395,
+    44.1379967,
+    -64.1280813,
+    45.1480732
+  ],
+  "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20240830T151649_R025_T20TLQ_20240830T204350",
+  "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+  "image_files": [
+    "original.webp",
+    "percent-gamma.webp",
+    "recommended.webp"
+  ],
+  "processing": {
+    "original": "Sentinel-2 L2A B04/B03/B02 true-colour RGB, MPC Data API scene rescale",
+    "percent_gamma": "Per-channel 2nd–98th percentile stretch followed by gamma correction (gamma=0.90)",
+    "recommended": "Sentinel-2 L2A B08/B04/B03, MPC Data API scene rescale, mild saturation/sharpen"
+  },
+  "source_urls": {
+    "original": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2B_MSIL2A_20240830T151649_R025_T20TLQ_20240830T204350&width=2048&height=2048&rescale=0%2C3500&nodata=0&format=png&assets=B04&assets=B03&assets=B02",
+    "recommended": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2B_MSIL2A_20240830T151649_R025_T20TLQ_20240830T204350&width=2048&height=2048&rescale=0%2C3500&nodata=0&format=png&assets=B08&assets=B04&assets=B03"
+  },
+  "source_projection": {
+    "epsg": 32620,
+    "transform": [
+      10,
+      0,
+      300000,
+      0,
+      -10,
+      5000040
+    ],
+    "shape": [
+      10980,
+      10980
+    ]
+  },
+  "generated_utc": "2026-12-26T07:58:03.753Z"
+}

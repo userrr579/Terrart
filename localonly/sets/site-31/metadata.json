@@ -1,0 +1,93 @@
+{
+  "id": "31",
+  "name": "圣托里尼火山口海岸",
+  "roman": "Santorini Caldera Coast",
+  "country": "希腊 · Greece",
+  "terrain": "火山岛 · 深水海湾",
+  "lat": 36.39,
+  "lon": 25.46,
+  "preferred_months": [
+    5,
+    6,
+    9,
+    10
+  ],
+  "process": "water",
+  "recommended_assets": [
+    "B04",
+    "B03",
+    "B02"
+  ],
+  "span_km": 12,
+  "caption": "弧形火山岛围住一枚浓蓝色海湾。",
+  "item_id": "S2B_MSIL2A_20260531T085549_R007_T35SLA_20260531T130423",
+  "date_utc": "2026-05-31T08:55:49.024000Z",
+  "cloud_cover_pct": 0.004621,
+  "mgrs_tile": "35SLA",
+  "item_bbox": [
+    24.7548268,
+    36.0361677,
+    25.998548,
+    37.0422472
+  ],
+  "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260531T085549_R007_T35SLA_20260531T130423",
+  "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/tiles/WebMercatorQuad",
+  "image_files": [
+    "original.webp",
+    "percent-gamma.webp",
+    "recommended.webp"
+  ],
+  "processing": {
+    "original": "Sentinel-2 L2A B04/B03/B02 true-colour RGB, MPC Data API scene rescale",
+    "percent_gamma": "Per-channel 2nd–98th percentile stretch followed by gamma correction (gamma=0.90)",
+    "recommended": "Sentinel-2 L2A B04/B03/B02, MPC Data API scene rescale, mild saturation/sharpen"
+  },
+  "source_urls": {
+    "tilejson": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=sentinel-2-l2a&item=S2B_MSIL2A_20260531T085549_R007_T35SLA_20260531T130423",
+    "original_assets": [
+      "B04",
+      "B03",
+      "B02"
+    ],
+    "recommended_assets": [
+      "B04",
+      "B03",
+      "B02"
+    ]
+  },
+  "source_projection": {
+    "epsg": 32635,
+    "transform": [
+      10,
+      0,
+      300000,
+      0,
+      -10,
+      4100040
+    ],
+    "shape": [
+      10980,
+      10980
+    ]
+  },
+  "rendering": {
+    "method": "Microsoft Planetary Computer WebMercatorQuad tiles mosaicked and cropped by geographic center",
+    "zoom": 13,
+    "original_tiles_requested": 16,
+    "original_tiles_received": 16,
+    "recommended_tiles_requested": 16,
+    "recommended_tiles_received": 16
+  },
+  "generated_utc": "2026-12-26T11:33:21.701Z",
+  "quality_check": {
+    "asset": "SCL",
+    "sample_point": [
+      25.46,
+      36.39
+    ],
+    "scl_class": 5,
+    "class_name": "非植被地表",
+    "note": "中心点不是云/云影。整景云量低于0.01%。",
+    "scope": "single center point; eo:cloud_cover is scene-level"
+  }
+}

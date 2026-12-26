@@ -1,0 +1,65 @@
+{
+  "id": "26",
+  "name": "巴丹吉林沙漠",
+  "roman": "Badain Jaran Desert",
+  "country": "中国 · China",
+  "terrain": "高大沙丘 · 沙丘湖",
+  "lat": 39.8,
+  "lon": 102.4,
+  "preferred_months": [
+    4,
+    5,
+    9,
+    10
+  ],
+  "process": "dry",
+  "recommended_assets": [
+    "B12",
+    "B11",
+    "B04"
+  ],
+  "span_km": 22,
+  "caption": "金色沙丘之间嵌着一串深蓝色沙丘湖。",
+  "item_id": "S2B_MSIL2A_20251013T035619_R004_T47TQE_20251013T074809",
+  "date_utc": "2025-10-13T03:56:19.024000Z",
+  "cloud_cover_pct": 0.00002,
+  "mgrs_tile": "47TQE",
+  "item_bbox": [
+    101.3301855,
+    39.6055476,
+    102.6603457,
+    40.6266494
+  ],
+  "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20251013T035619_R004_T47TQE_20251013T074809",
+  "data_api_base": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+  "image_files": [
+    "original.webp",
+    "percent-gamma.webp",
+    "recommended.webp"
+  ],
+  "processing": {
+    "original": "Sentinel-2 L2A B04/B03/B02 true-colour RGB, MPC Data API scene rescale",
+    "percent_gamma": "Per-channel 2nd–98th percentile stretch followed by gamma correction (gamma=0.90)",
+    "recommended": "Sentinel-2 L2A B12/B11/B04, MPC Data API scene rescale, mild saturation/sharpen"
+  },
+  "source_urls": {
+    "original": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2B_MSIL2A_20251013T035619_R004_T47TQE_20251013T074809&width=2048&height=2048&rescale=0%2C6000&nodata=0&format=png&assets=B04&assets=B03&assets=B02",
+    "recommended": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2B_MSIL2A_20251013T035619_R004_T47TQE_20251013T074809&width=2048&height=2048&rescale=0%2C6000&nodata=0&format=png&assets=B12&assets=B11&assets=B04"
+  },
+  "source_projection": {
+    "epsg": 32647,
+    "transform": [
+      10,
+      0,
+      699960,
+      0,
+      -10,
+      4500000
+    ],
+    "shape": [
+      10980,
+      10980
+    ]
+  },
+  "generated_utc": "2026-12-26T07:59:26.251Z"
+}
